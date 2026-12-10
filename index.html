@@ -4,109 +4,103 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mymensingh Tour Group - MTG | Travel Is The Best Teacher</title>
-<meta name="description" content="Group, study, corporate, family and international tours from Mymensingh. Package tours, bus tickets, ship booking and hotel reservation. We are committed to safe travel.">
+<meta name="description" content="Nationwide tour packages from Mymensingh: group, study, corporate, family and international tours, bus tickets, ship booking and hotel reservation.">
 <link rel="icon" href="FB_IMG_1796884726202.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0B1B36;--sky:#00AEEF;--sun:#F7941D;--bg:#F8FAFC;--line:#E2E8F0;--muted:#526077;--wa:#1FAF57}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--navy);background:#fff;line-height:1.6;-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans','Hind Siliguri',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--navy);background:#fff;line-height:1.6;-webkit-text-size-adjust:100%}
+html[lang="bn"] body{font-family:'Hind Siliguri','Plus Jakarta Sans',system-ui,sans-serif;line-height:1.7}
 body.lock{overflow:hidden}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 section{padding:68px 0}
-.eyebrow{color:var(--sky);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
-h2{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:800;line-height:1.2}
-.lead{color:var(--muted);max-width:600px;margin-top:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:8px;border:1px solid transparent;font-weight:700;font-size:.95rem;cursor:pointer;transition:background .15s,border-color .15s}
+.eyebrow{color:#0089bf;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+html[lang="bn"] .eyebrow{letter-spacing:0;font-size:.9rem}
+h2{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:800;line-height:1.25}
+.lead{color:var(--muted);max-width:640px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:8px;border:1px solid transparent;font-weight:700;font-size:.95rem;cursor:pointer;transition:background .15s;text-align:center}
 .btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#188f47}
 .btn-sun{background:var(--sun);color:#1b1305}.btn-sun:hover{background:#e08410}
 .btn-line{border-color:rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:rgba(255,255,255,.12)}
-.btn-out{border-color:var(--navy);color:var(--navy);background:#fff}.btn-out:hover{background:var(--bg)}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
-
-/* images */
 .ph{position:relative;overflow:hidden;background:var(--navy)}
 .ph img{width:100%;height:100%;object-fit:cover}
-.ph.broken::after{content:"MTG";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.35);font-weight:800;letter-spacing:.2em;font-size:1.1rem}
+.ph.broken::after,.ph.noimg::after{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;padding:16px;text-align:center;color:rgba(255,255,255,.55);font-weight:700;font-size:.95rem}
+.ph.broken:not([data-label])::after,.ph.noimg:not([data-label])::after{content:"MTG"}
 
-/* header */
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;line-height:1.15;font-size:.95rem}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;line-height:1.15;font-size:.95rem;min-width:0}
 .brand .ph{width:44px;height:44px;border-radius:8px;background:#fff;border:1px solid var(--line);flex:none}
 .brand .ph img{object-fit:contain}
 .brand small{display:block;font-weight:600;color:var(--muted);font-size:.7rem}
-nav ul{display:flex;gap:24px;list-style:none;font-weight:600;font-size:.92rem}
-nav a{padding:6px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--sky)}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:600;font-size:.92rem}
+nav a{padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}nav a:hover{border-color:var(--sky)}
 .right{display:flex;align-items:center;gap:10px}
-.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:1.3rem;line-height:1}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:7px 11px;font-weight:700;font-size:.85rem;cursor:pointer;min-height:38px}
+.lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.burger{display:none;width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:1.3rem;line-height:1}
 
-/* hero */
 .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;padding:120px 0 56px;color:#fff;background:var(--navy)}
 .hero>.ph{position:absolute;inset:0}
-.hero>.ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,27,54,.55) 0%,rgba(11,27,54,.82) 100%)}
+.hero>.ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,27,54,.55),rgba(11,27,54,.85))}
 .hero .wrap{position:relative;z-index:2;width:100%}
-.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);font-weight:800;line-height:1.1;max-width:760px}
-.slogan{margin:14px 0 6px;font-weight:700;letter-spacing:.14em;color:var(--sun);font-size:.85rem}
-.hero p.sub{max-width:560px;color:#dbe6f2;font-size:1.05rem}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
-.facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
-.facts div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.25);margin-bottom:6px}
+.hero h1{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;line-height:1.12;max-width:780px}
+.slogan{margin:14px 0 4px;font-weight:700;letter-spacing:.14em;color:var(--sun);font-size:.85rem}
+.safe{font-weight:600;color:#fff;margin-bottom:10px}
+.mission{max-width:640px;color:#dbe6f2;font-size:1.05rem}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 28px}
+.facts{display:flex;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.25);padding-top:16px}
+.facts div{padding-right:24px;margin-right:24px;border-right:1px solid rgba(255,255,255,.25);margin-bottom:6px}
 .facts div:last-child{border:0;margin:0;padding:0}
-.facts b{display:block;font-size:1.25rem;font-weight:800}.facts span{font-size:.8rem;color:#c3d3e6}
+.facts b{display:block;font-size:1.2rem;font-weight:800}.facts span{font-size:.8rem;color:#c3d3e6}
 
-/* tours */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
-.tab{padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.9rem;cursor:pointer}
+.tab{padding:8px 15px;border-radius:8px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.9rem;cursor:pointer}
 .tab[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .card .ph{height:180px}
 .card .tag{position:absolute;left:12px;top:12px;z-index:2;background:#fff;color:var(--navy);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:6px}
-.cb{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
-.cb h3{font-size:1.08rem;line-height:1.3}
-.meta{font-size:.85rem;color:var(--muted);font-weight:500}
+.cb{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.cb h3{font-size:1.06rem;line-height:1.35}
+.desc{font-size:.88rem;color:var(--muted)}
+.meta{font-size:.84rem;color:var(--muted);font-weight:500}
 .inc{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
 .inc li{font-size:.76rem;font-weight:600;background:var(--bg);border:1px solid var(--line);padding:2px 9px;border-radius:6px}
 .cf{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding-top:8px}
-.price{font-size:1.35rem;font-weight:800}.price small{display:block;font-size:.72rem;font-weight:600;color:var(--muted)}
+.price{font-size:1.3rem;font-weight:800}.price small{display:block;font-size:.72rem;font-weight:600;color:var(--muted)}
 .note{font-size:.82rem;color:var(--muted);margin-top:18px}
-
-/* services */
 .alt{background:var(--bg)}
-.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:28px}
-.svc div{background:#fff;border:1px solid var(--line);border-left:3px solid var(--sky);border-radius:8px;padding:16px 18px;font-weight:700}
-.svc small{display:block;font-weight:500;color:var(--muted);font-size:.82rem;margin-top:2px}
-
-/* why */
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:26px}
+.svc div{background:#fff;border:1px solid var(--line);border-left:3px solid var(--sky);border-radius:8px;padding:14px 18px;font-weight:700}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.split .ph{height:380px;border-radius:12px}
+.split>.ph{height:380px;border-radius:12px}
+.split>.ph.shot{height:auto;aspect-ratio:3/4;max-height:540px;background:#fff;border:1px solid var(--line)}
+.split>.ph.shot img{object-fit:contain}
 .pts{list-style:none;margin-top:20px;display:grid;gap:16px}
 .pts b{display:block}.pts span{color:var(--muted);font-size:.92rem}
-
-/* gallery */
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.gal figure{margin:0}.gal .ph{height:320px;border-radius:12px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:26px}
+.gal figure{grid-column:span 2;margin:0}.gal figure:nth-child(n+4){grid-column:span 3}
+.gal .ph{height:260px;border-radius:12px}
 .gal figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
-
-/* inquiry */
 .inq{background:var(--navy);color:#fff}
 .inq .lead{color:#b9c8da}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;max-width:820px}
 .full{grid-column:1/-1}
-label{display:block;font-size:.8rem;font-weight:600;margin-bottom:5px;color:#d4e0ee}
+label{display:block;font-size:.82rem;font-weight:600;margin-bottom:5px;color:#d4e0ee}
 input,select,textarea{width:100%;padding:11px 12px;border-radius:8px;border:1px solid transparent;background:#fff;color:var(--navy);font:inherit;font-size:.95rem}
 textarea{resize:vertical}
-.fb{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.fb{display:flex;flex-wrap:wrap;gap:12px}
 .fine{font-size:.8rem;color:#9fb2c8;margin-top:12px;max-width:820px}
-
-/* footer */
 footer{background:#07132a;color:#b9c8da;padding:50px 0 24px;font-size:.92rem}
 .fg{display:grid;grid-template-columns:1.3fr 1.3fr 1fr;gap:34px}
 footer h4{color:#fff;margin-bottom:10px;font-size:.95rem}
@@ -114,12 +108,8 @@ footer li{list-style:none;margin:7px 0}footer a:hover{color:#fff;text-decoration
 footer .brand{color:#fff;margin-bottom:12px}
 .open{display:inline-block;margin-top:8px;border:1px solid #2b8a57;color:#6fdc9d;padding:2px 12px;border-radius:6px;font-weight:700;font-size:.78rem}
 .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:16px;font-size:.8rem;text-align:center}
-
-/* floating wa */
 .fab{position:fixed;right:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.28)}
 .fab svg{width:30px;height:30px;fill:#fff}
-
-/* modal */
 .modal{position:fixed;inset:0;z-index:100;background:rgba(7,19,42,.72);display:none;align-items:center;justify-content:center;padding:16px}
 .modal.open{display:flex}
 .box{background:#fff;border-radius:12px;padding:24px;width:100%;max-width:440px;max-height:92vh;overflow:auto;position:relative}
@@ -129,150 +119,169 @@ footer .brand{color:#fff;margin-bottom:12px}
 .box input{background:var(--bg);border-color:var(--line);margin-bottom:12px}
 .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;background:none;font-size:1.6rem;cursor:pointer;border-radius:8px}.x:hover{background:var(--bg)}
 .tot{display:flex;justify-content:space-between;background:var(--bg);border:1px solid var(--line);padding:10px 14px;border-radius:8px;font-weight:700;margin-bottom:10px}
-.tn{font-size:.78rem;color:var(--muted);margin-bottom:14px}
-
-@media(max-width:860px){
+.tn{font-size:.8rem;color:var(--muted);margin-bottom:14px}
+@media(max-width:900px){
+nav ul{gap:14px;font-size:.85rem}
+}
+@media(max-width:820px){
 section{padding:52px 0}
 .burger{display:block}
 nav{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 16px;display:none}
 nav.open{display:block}
-nav ul{flex-direction:column;gap:0}nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
-.right .btn{display:none}
-.split,.gal,.fg{grid-template-columns:1fr}
-.split{gap:24px}.split .ph{height:260px}.gal .ph{height:240px}
+nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+.right>.btn{display:none}
+.split,.fg,.form{grid-template-columns:1fr}
+.split{gap:24px}.split>.ph{height:260px}.split>.ph.shot{max-height:none;aspect-ratio:3/4}
+.gal{grid-template-columns:1fr 1fr}.gal figure,.gal figure:nth-child(n+4){grid-column:auto}.gal figure:first-child{grid-column:1/-1}
+.gal .ph{height:200px}
 .hero{min-height:80vh;padding-top:100px}
-.form{grid-template-columns:1fr}
-.facts div{padding-right:16px;margin-right:16px}
+.facts div{padding-right:14px;margin-right:14px}
 }
-@media(max-width:420px){.brand small{display:none}.cf{flex-direction:column;align-items:stretch}.cf .btn{width:100%}}
+@media(max-width:420px){.brand small{display:none}.brand{font-size:.85rem}.cf{flex-direction:column;align-items:stretch}.cf .btn{width:100%}.gal{grid-template-columns:1fr}.gal figure:first-child{grid-column:auto}}
 </style>
 </head>
 <body>
 
 <header>
 <div class="wrap bar">
-  <a class="brand" href="#top" aria-label="Mymensingh Tour Group home">
+  <a class="brand" href="#top" aria-label="Mymensingh Tour Group - MTG">
     <span class="ph"><img src="FB_IMG_1796884726202.jpg" alt="MTG logo" width="44" height="44"></span>
-    <span>Mymensingh Tour Group<small>Travel Is The Best Teacher</small></span>
+    <span>Mymensingh Tour Group<small>TRAVEL IS THE BEST TEACHER</small></span>
   </a>
   <nav id="nav" aria-label="Main">
     <ul>
-      <li><a href="#tours">Tours</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#why">Why MTG</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#tours" data-i="nav_tours">Tours</a></li>
+      <li><a href="#services" data-i="nav_services">Services</a></li>
+      <li><a href="#why" data-i="nav_why">Why MTG</a></li>
+      <li><a href="#gallery" data-i="nav_gallery">Gallery</a></li>
+      <li><a href="#contact" data-i="nav_contact">Contact</a></li>
     </ul>
   </nav>
   <div class="right">
-    <a class="btn btn-wa" data-wa="Assalamu Alaikum MTG, I would like to know about your upcoming tours.">Book via WhatsApp</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
+    <a class="btn btn-wa" data-wa="Assalamu Alaikum MTG, I would like to know about your upcoming tours." data-i="nav_book">Book via WhatsApp</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" data-l="bn" aria-pressed="false">বাংলা</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
   </div>
 </div>
 </header>
 
 <main id="top">
-<section class="hero" style="padding-bottom:56px">
-  <div class="ph"><img src="IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg" alt="Scenic travel destination"></div>
+<section class="hero">
+  <div class="ph"><img src="IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg" alt="Scenic destination in Bangladesh"></div>
   <div class="wrap">
     <h1>Mymensingh Tour Group - MTG</h1>
     <div class="slogan">TRAVEL IS THE BEST TEACHER</div>
-    <p class="sub">We are committed to safe travel. Group, study, corporate and family tours, with departures from Mymensingh.</p>
+    <div class="safe" data-i="safe">We Are Committed To Safe Travel</div>
+    <p class="mission" data-i="mission">Nationwide tour packages with expert tour guidelines and quality service on a budget.</p>
     <div class="ctas">
-      <a href="#tours" class="btn btn-sun">View upcoming tours</a>
-      <a class="btn btn-line" data-wa="Assalamu Alaikum MTG, I would like to chat about a trip.">Chat on WhatsApp</a>
+      <a href="#tours" class="btn btn-sun" data-i="cta_view">View upcoming tours</a>
+      <a class="btn btn-line" data-wa="Assalamu Alaikum MTG, I would like to chat about a trip." data-i="cta_chat">Chat on WhatsApp</a>
     </div>
     <div class="facts">
-      <div><b>11K+</b><span>Followers</span></div>
-      <div><b>779+</b><span>Posts</span></div>
-      <div><b>Always open</b><span>Reservations &amp; online booking</span></div>
-      <div><b>Mymensingh</b><span>Departure city</span></div>
+      <div><b>11K</b><span data-i="f_followers">Followers</span></div>
+      <div><b id="fFollowing">6</b><span data-i="f_following">Following</span></div>
+      <div><b>779</b><span data-i="f_posts">Posts</span></div>
+      <div><b data-i="f_open_b">Always open</b><span data-i="f_open_s">Reservations &amp; online booking</span></div>
     </div>
   </div>
 </section>
 
 <section id="tours">
 <div class="wrap">
-  <div class="eyebrow">Upcoming tours</div>
-  <h2>Choose your trip</h2>
-  <p class="lead">All trips depart from Mymensingh. Prices are per person; MTG confirms seat availability and payment details after you send a request.</p>
-  <div class="tabs" id="tabs" role="group" aria-label="Filter tours">
-    <button class="tab" data-f="all" aria-pressed="true">All trips</button>
-    <button class="tab" data-f="hill" aria-pressed="false">Hill Tracts</button>
-    <button class="tab" data-f="beach" aria-pressed="false">Beach &amp; Island</button>
-    <button class="tab" data-f="haor" aria-pressed="false">Haor &amp; Nature</button>
+  <div class="eyebrow" data-i="t_eyebrow">Upcoming tours</div>
+  <h2 data-i="t_h">Choose your trip</h2>
+  <p class="lead" data-i="t_lead">All trips depart from Mymensingh. Fares are per person; MTG confirms seat availability and payment details after you send a request.</p>
+  <div class="tabs" id="tabs" role="group">
+    <button class="tab" data-f="all" aria-pressed="true" data-i="tab_all">All trips</button>
+    <button class="tab" data-f="hill" aria-pressed="false" data-i="tab_hill">Hill Tracts</button>
+    <button class="tab" data-f="beach" aria-pressed="false" data-i="tab_beach">Beach &amp; Island</button>
+    <button class="tab" data-f="nature" aria-pressed="false" data-i="tab_nature">Haor &amp; Nature</button>
+    <button class="tab" data-f="heritage" aria-pressed="false" data-i="tab_heritage">Heritage &amp; Wildlife</button>
   </div>
+  <!-- TODO: add Paharpur/Mahasthangarh/Sixty Dome Mosque filename (see tour id "paharpur" in the script) -->
   <div class="grid" id="tourGrid"></div>
-  <p class="note">Dates and prices can change by season and group size. Message us for the latest schedule.</p>
+  <p class="note" data-i="t_note">Dates and fares can change by season and group size. Message us for the latest schedule.</p>
 </div>
 </section>
 
 <section id="services" class="alt">
 <div class="wrap">
-  <div class="eyebrow">Services</div>
-  <h2>What we arrange</h2>
+  <div class="eyebrow" data-i="s_eyebrow">Services</div>
+  <h2 data-i="s_bio">With quality service, highest safety, and expert guidelines, we organize:</h2>
   <div class="svc">
-    <div>Group Tour<small>Friends and community groups</small></div>
-    <div>Study Tour<small>Schools, colleges and universities</small></div>
-    <div>Corporate Tour<small>Office and team outings</small></div>
-    <div>Family Tour<small>Planned for all ages</small></div>
-    <div>International Tour<small>Trips outside Bangladesh</small></div>
-    <div>Package Tours<small>Transport, stay and guide together</small></div>
-    <div>Bus Tickets<small>Reservations from Mymensingh</small></div>
-    <div>Ship Booking<small>Ferry and ship reservations</small></div>
-    <div>Hotel Reservation<small>Rooms at your destination</small></div>
+    <div data-i="s_group">Group Tour</div><div data-i="s_study">Study Tour</div><div data-i="s_corp">Corporate Tour</div>
+    <div data-i="s_family">Family Tour</div><div data-i="s_intl">International Tour</div><div data-i="s_pkg">Package Tour</div>
+    <div data-i="s_bus">Bus Ticket</div><div data-i="s_ship">Ship Booking</div><div data-i="s_hotel">Hotel Reservation</div>
   </div>
 </div>
 </section>
 
 <section id="why">
 <div class="wrap split">
-  <div class="ph"><img src="IMG_7b9bbf30-fea9-4b6d-8866-977576d263d7.jpg" alt="Scenic highlight from an MTG trip" loading="lazy"></div>
+  <div class="ph"><img src="IMG_7b9bbf30-fea9-4b6d-8866-977576d263d7.jpg" alt="Scenic view from an MTG trip" loading="lazy"></div>
   <div>
-    <div class="eyebrow">Why MTG</div>
-    <h2>Local organisers, safe travel</h2>
+    <div class="eyebrow" data-i="w_eyebrow">Why MTG</div>
+    <h2 data-i="w_h">Local organisers, safe travel</h2>
     <ul class="pts">
-      <li><b>Departures from Mymensingh</b><span>No need to go to Dhaka first. Board in your own city.</span></li>
-      <li><b>Committed to safe travel</b><span>Planned routes, arranged transport and a tour leader with the group.</span></li>
-      <li><b>Booking made simple</b><span>Reserve over WhatsApp or phone. We are always open.</span></li>
-      <li><b>Tours for every kind of group</b><span>Study, corporate, family and international trips, or a custom plan.</span></li>
+      <li><b data-i="w1t">Departures from Mymensingh</b><span data-i="w1d">No need to go to Dhaka first. Board in your own city.</span></li>
+      <li><b data-i="w2t">Committed to safe travel</b><span data-i="w2d">Planned routes, arranged transport and expert guidelines for every group.</span></li>
+      <li><b data-i="w3t">Budget-friendly packages</b><span data-i="w3d">Quality service at fares that work for students, families and offices.</span></li>
+      <li><b data-i="w4t">Reservations &amp; online booking</b><span data-i="w4d">Book by WhatsApp or phone. We are always open.</span></li>
     </ul>
   </div>
 </div>
 </section>
 
-<section id="gallery" class="alt">
-<div class="wrap">
-  <div class="eyebrow">Gallery</div>
-  <h2>On the road with MTG</h2>
-  <div class="gal">
-    <figure><div class="ph"><img src="IMG_0bd5eab7-58e8-47c8-b098-891f44a4a801.jpg" alt="MTG coach on the road" loading="lazy"></div><figcaption>Coach and road</figcaption></figure>
-    <figure><div class="ph"><img src="IMG_449a9f17-9248-4194-a622-08da5ae910f0.jpg" alt="Mountain sunrise on an MTG trip" loading="lazy"></div><figcaption>Mountain sunrise</figcaption></figure>
+<section id="page" class="alt">
+<div class="wrap split">
+  <div>
+    <div class="eyebrow" data-i="p_eyebrow">Facebook page</div>
+    <h2 data-i="p_h">Follow MTG on Facebook</h2>
+    <p class="lead" data-i="p_lead">Trip updates, announcements and booking enquiries are posted on our page, followed by 11K people.</p>
+    <p class="lead" style="margin-top:14px"><a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener" class="btn btn-sun" data-i="p_btn">Visit our Facebook page</a></p>
   </div>
-  <p class="note">More trip photos and updates on our <a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener" style="text-decoration:underline">Facebook page</a>.</p>
+  <div class="ph shot"><img src="Screenshot_20261210_201834_Facebook.jpg" alt="Mymensingh Tour Group - MTG Facebook page" loading="lazy"></div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+  <div class="eyebrow" data-i="g_eyebrow">Gallery</div>
+  <h2 data-i="g_h">On the road with MTG</h2>
+  <div class="gal">
+    <figure><div class="ph"><img src="FB_IMG_1796911876964.jpg" alt="" loading="lazy"></div><figcaption data-i="g1">Winding hill highway route</figcaption></figure>
+    <figure><div class="ph"><img src="FB_IMG_1796911885971.jpg" alt="" loading="lazy"></div><figcaption data-i="g2">Green terraced hill ridges</figcaption></figure>
+    <figure><div class="ph"><img src="FB_IMG_1796911891648.jpg" alt="" loading="lazy"></div><figcaption data-i="g3">Misty mountain valley and river</figcaption></figure>
+    <figure><div class="ph"><img src="FB_IMG_1796911905430.jpg" alt="" loading="lazy"></div><figcaption data-i="g4">Cloud-level walkway and hill cottages</figcaption></figure>
+    <figure><div class="ph"><img src="FB_IMG_1796912392243.jpg" alt="" loading="lazy"></div><figcaption data-i="g5">Haor island village on open water</figcaption></figure>
+  </div>
+  <p class="note"><span data-i="g_more">See full trip albums on our</span> <a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener" style="text-decoration:underline" data-i="g_fb">Facebook page</a>.</p>
 </div>
 </section>
 
 <section id="inquiry" class="inq">
 <div class="wrap">
-  <div class="eyebrow">Custom tour</div>
-  <h2>Planning a trip for your group?</h2>
-  <p class="lead">Tell us about your batch, office or family and we will reply with a package.</p>
+  <div class="eyebrow" data-i="q_eyebrow">Custom tour</div>
+  <h2 data-i="q_h">Planning a trip for your group?</h2>
+  <p class="lead" data-i="q_lead">Tell us about your batch, office or family and we will reply with a package.</p>
   <form class="form" id="inqForm">
-    <div><label for="inqName">Your name</label><input id="inqName" required autocomplete="name"></div>
-    <div><label for="inqPhone">Phone</label><input id="inqPhone" type="tel" required autocomplete="tel"></div>
-    <div><label for="inqGroup">Group type</label>
-      <select id="inqGroup"><option>Study tour</option><option>Corporate tour</option><option>Family tour</option><option>Group tour</option><option>International tour</option></select></div>
-    <div><label for="inqCount">Number of travelers</label><input id="inqCount" type="number" min="1" value="10"></div>
-    <div><label for="inqDest">Destination</label><input id="inqDest" placeholder="e.g. Sajek Valley"></div>
-    <div><label for="inqDate">Preferred date</label><input id="inqDate" type="date"></div>
-    <div class="full"><label for="inqNotes">Budget per person or other notes</label><textarea id="inqNotes" rows="3"></textarea></div>
+    <div><label for="inqName" data-i="q_name">Your name</label><input id="inqName" required autocomplete="name"></div>
+    <div><label for="inqPhone" data-i="q_phone">Phone</label><input id="inqPhone" type="tel" required autocomplete="tel"></div>
+    <div><label for="inqGroup" data-i="q_group">Group type</label>
+      <select id="inqGroup"><option data-i="s_study">Study Tour</option><option data-i="s_corp">Corporate Tour</option><option data-i="s_family">Family Tour</option><option data-i="s_group">Group Tour</option><option data-i="s_intl">International Tour</option></select></div>
+    <div><label for="inqCount" data-i="q_count">Number of travelers</label><input id="inqCount" type="number" min="1" value="10"></div>
+    <div><label for="inqDest" data-i="q_dest">Destination</label><input id="inqDest" data-ph="q_dest_ph" placeholder="e.g. Sajek Valley"></div>
+    <div><label for="inqDate" data-i="q_date">Preferred date</label><input id="inqDate" type="date"></div>
+    <div class="full"><label for="inqNotes" data-i="q_notes">Budget per person or other notes</label><textarea id="inqNotes" rows="3"></textarea></div>
     <div class="full fb">
-      <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
-      <button class="btn btn-line" type="button" id="mailBtn">Send by email</button>
+      <button class="btn btn-wa" type="submit" data-i="q_wa">Send on WhatsApp</button>
+      <button class="btn btn-line" type="button" id="mailBtn" data-i="q_mail">Send by email</button>
     </div>
   </form>
-  <p class="fine">Sending this form opens WhatsApp or your email app with the details filled in. No payment is taken on this website.</p>
+  <p class="fine" data-i="q_fine">Sending this form opens WhatsApp or your email app with the details filled in. No payment is taken on this website.</p>
 </div>
 </section>
 </main>
@@ -281,114 +290,199 @@ nav ul{flex-direction:column;gap:0}nav a{display:block;padding:12px 0;border-bot
 <div class="wrap">
   <div class="fg">
     <div>
-      <div class="brand"><span class="ph"><img src="FB_IMG_1796884726202.jpg" alt="MTG logo" loading="lazy" width="44" height="44"></span><span>Mymensingh Tour Group<small style="color:#9fb2c8">Travel Is The Best Teacher</small></span></div>
-      <p>We are committed to safe travel. Reservations and online booking.</p>
-      <span class="open">Always open</span>
+      <div class="brand"><span class="ph"><img src="FB_IMG_1796884726202.jpg" alt="MTG logo" loading="lazy" width="44" height="44"></span><span>Mymensingh Tour Group<small style="color:#9fb2c8">TRAVEL IS THE BEST TEACHER</small></span></div>
+      <p data-i="ft_about">Travel company. Reservations and online booking, departures from Mymensingh.</p>
+      <span class="open" data-i="ft_open">Always open</span>
     </div>
     <div>
-      <h4>Contact</h4>
+      <h4 data-i="ft_contact">Contact</h4>
       <ul>
-        <li>Kanchijuli Mur, near Arshi Enterprise, Mymensingh, Bangladesh<br>Plus Code: Q98V+C8 Mymensingh</li>
-        <li>WhatsApp / Phone: <a href="https://wa.me/8801989977505" target="_blank" rel="noopener">01989-977505</a></li>
-        <li>Phone: <a href="tel:+8801721127201">01721127201</a></li>
+        <li><span data-i="ft_addr">Kanchijuli Mur, near Arshi Enterprise, Mymensingh, Bangladesh</span><br>Plus Code: Q98V+C8 Mymensingh</li>
+        <li><span data-i="ft_wa">WhatsApp / Phone:</span> <a href="https://wa.me/8801989977505" target="_blank" rel="noopener">01989-977505</a></li>
+        <li><span data-i="ft_ph">Phone:</span> <a href="tel:+8801721127201">01721127201</a></li>
         <li>Email: <a href="mailto:mtgoffice@gmail.com">mtgoffice@gmail.com</a></li>
       </ul>
     </div>
     <div>
-      <h4>Links</h4>
+      <h4 data-i="ft_links">Links</h4>
       <ul>
-        <li><a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener">Facebook page</a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Q98V%2BC8+Mymensingh" target="_blank" rel="noopener">Open in Google Maps</a></li>
-        <li><a href="#tours">Upcoming tours</a></li>
-        <li><a href="#inquiry">Custom tour request</a></li>
+        <li><a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener" data-i="g_fb">Facebook page</a></li>
+        <li><a href="https://maps.app.goo.gl/YpsryWQBVNAER5Bt7?g_st=ac" target="_blank" rel="noopener" data-i="ft_map">Open in Google Maps</a></li>
+        <li><a href="#tours" data-i="ft_tours">Upcoming tours</a></li>
+        <li><a href="#inquiry" data-i="ft_custom">Custom tour request</a></li>
       </ul>
     </div>
   </div>
-  <div class="copy">&copy; 2026 Mymensingh Tour Group - MTG. All rights reserved.</div>
+  <div class="copy">&copy; 2026 Mymensingh Tour Group - MTG</div>
 </div>
 </footer>
 
-<a class="fab" data-wa="Assalamu Alaikum MTG, I have a question." aria-label="Chat on WhatsApp">
+<a class="fab" data-wa="Assalamu Alaikum MTG, I have a question." aria-label="WhatsApp">
 <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.6 1.5 7 0 12.6-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.300C5.600 9.900 10.300 5.400 16 5.400s10.400 4.500 10.400 10.100S21.700 25.800 16 25.800zm5.700-7.500c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.300 8.300 0 0 1-4.100-3.600c-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.500 2 .8 2.800.9 3.800.7.600-.1 1.800-.8 2.100-1.500s.3-1.300.2-1.500-.3-.2-.6-.4z"/></svg>
 </a>
 
 <div class="modal" id="modal" aria-hidden="true">
   <div class="box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <button class="x" id="mClose" aria-label="Close">&times;</button>
-    <h3 id="mTitle">Request a seat</h3>
+    <h3 id="mTitle" data-i="b_title">Request a seat</h3>
     <div class="trip" id="mTrip"></div>
-    <label for="bookName">Your name</label>
-    <input id="bookName" autocomplete="name" placeholder="Full name">
-    <label for="bookSeats">Number of seats</label>
+    <label for="bookName" data-i="q_name">Your name</label>
+    <input id="bookName" autocomplete="name">
+    <label for="bookSeats" data-i="b_seats">Number of seats</label>
     <input id="bookSeats" type="number" min="1" max="60" value="1" inputmode="numeric">
-    <div class="tot"><span>Estimated total</span><span id="bookTotal"></span></div>
-    <p class="tn">This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.</p>
-    <button class="btn btn-wa" style="width:100%" id="bookGo">Send request on WhatsApp</button>
+    <div class="tot"><span data-i="b_total">Estimated total</span><span id="bookTotal"></span></div>
+    <p class="tn" data-i="b_note">This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.</p>
+    <button class="btn btn-wa" style="width:100%" id="bookGo" data-i="b_send">Send request on WhatsApp</button>
   </div>
 </div>
 
 <script>
 (function(){
 var NUM="8801989977505",MAIL="mtgoffice@gmail.com";
-function waLink(t){return"https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
-function money(n){return"\u09F3"+n.toLocaleString("en-IN")}
+var lang="en";
 
+var I18N={
+en:{nav_tours:"Tours",nav_services:"Services",nav_why:"Why MTG",nav_gallery:"Gallery",nav_contact:"Contact",nav_book:"Book via WhatsApp",
+safe:"We Are Committed To Safe Travel",mission:"Nationwide tour packages with expert tour guidelines and quality service on a budget.",
+cta_view:"View upcoming tours",cta_chat:"Chat on WhatsApp",f_followers:"Followers",f_following:"Following",f_posts:"Posts",f_open_b:"Always open",f_open_s:"Reservations & online booking",
+t_eyebrow:"Upcoming tours",t_h:"Choose your trip",t_lead:"All trips depart from Mymensingh. Fares are per person; MTG confirms seat availability and payment details after you send a request.",
+tab_all:"All trips",tab_hill:"Hill Tracts",tab_beach:"Beach & Island",tab_nature:"Haor & Nature",tab_heritage:"Heritage & Wildlife",
+t_note:"Dates and fares can change by season and group size. Message us for the latest schedule.",
+t_depart:"Departs from Mymensingh",t_pp:"per person",t_book:"Book seat",
+s_eyebrow:"Services",s_bio:"With quality service, highest safety, and expert guidelines, we organize:",
+s_group:"Group Tour",s_study:"Study Tour",s_corp:"Corporate Tour",s_family:"Family Tour",s_intl:"International Tour",s_pkg:"Package Tour",s_bus:"Bus Ticket",s_ship:"Ship Booking",s_hotel:"Hotel Reservation",
+w_eyebrow:"Why MTG",w_h:"Local organisers, safe travel",
+w1t:"Departures from Mymensingh",w1d:"No need to go to Dhaka first. Board in your own city.",
+w2t:"Committed to safe travel",w2d:"Planned routes, arranged transport and expert guidelines for every group.",
+w3t:"Budget-friendly packages",w3d:"Quality service at fares that work for students, families and offices.",
+w4t:"Reservations & online booking",w4d:"Book by WhatsApp or phone. We are always open.",
+p_eyebrow:"Facebook page",p_h:"Follow MTG on Facebook",p_lead:"Trip updates, announcements and booking enquiries are posted on our page, followed by 11K people.",p_btn:"Visit our Facebook page",
+g_eyebrow:"Gallery",g_h:"On the road with MTG",g1:"Winding hill highway route",g2:"Green terraced hill ridges",g3:"Misty mountain valley and river",g4:"Cloud-level walkway and hill cottages",g5:"Haor island village on open water",
+g_more:"See full trip albums on our",g_fb:"Facebook page",
+q_eyebrow:"Custom tour",q_h:"Planning a trip for your group?",q_lead:"Tell us about your batch, office or family and we will reply with a package.",
+q_name:"Your name",q_phone:"Phone",q_group:"Group type",q_count:"Number of travelers",q_dest:"Destination",q_dest_ph:"e.g. Sajek Valley",q_date:"Preferred date",q_notes:"Budget per person or other notes",
+q_wa:"Send on WhatsApp",q_mail:"Send by email",q_fine:"Sending this form opens WhatsApp or your email app with the details filled in. No payment is taken on this website.",
+ft_about:"Travel company. Reservations and online booking, departures from Mymensingh.",ft_open:"Always open",ft_contact:"Contact",
+ft_addr:"Kanchijuli Mur, near Arshi Enterprise, Mymensingh, Bangladesh",ft_wa:"WhatsApp / Phone:",ft_ph:"Phone:",ft_links:"Links",ft_map:"Open in Google Maps",ft_tours:"Upcoming tours",ft_custom:"Custom tour request",
+b_title:"Request a seat",b_seats:"Number of seats",b_total:"Estimated total",b_note:"This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.",b_send:"Send request on WhatsApp",
+title:"Mymensingh Tour Group - MTG | Travel Is The Best Teacher",
+n:" nights / ",d:" days",
+i_busn:"Non-AC bus",i_busa:"AC bus",i_resort:"Resort stay",i_hotel:"Hotel",i_meals:"Meals",i_bf:"Breakfast",i_guide:"Tour guide",i_boat:"Boat",i_ship:"Ship ticket",i_perm:"Entry permits"},
+bn:{nav_tours:"ট্যুর",nav_services:"সেবা",nav_why:"কেন MTG",nav_gallery:"গ্যালারি",nav_contact:"যোগাযোগ",nav_book:"হোয়াটসঅ্যাপে বুক করুন",
+safe:"নিরাপদ ভ্রমণে আমরা অঙ্গীকারবদ্ধ",mission:"স্বল্প বাজেটে আমরাই দিচ্ছি দক্ষ ট্যুর গাইডলাইন, উন্নত সেবা নিয়ে দেশব্যাপী ট্যুর প্যাকেজ",
+cta_view:"আসন্ন ট্যুর দেখুন",cta_chat:"হোয়াটসঅ্যাপে চ্যাট করুন",f_followers:"ফলোয়ার",f_following:"ফলোইং",f_posts:"পোস্ট",f_open_b:"সবসময় খোলা",f_open_s:"রিজার্ভেশন ও অনলাইন বুকিং",
+t_eyebrow:"আসন্ন ট্যুর",t_h:"আপনার ট্যুর বেছে নিন",t_lead:"সব ট্যুর ময়মনসিংহ থেকে ছাড়ে। ভাড়া জনপ্রতি; অনুরোধ পাঠানোর পর আসন খালি আছে কি না এবং পেমেন্টের তথ্য MTG নিজে নিশ্চিত করবে।",
+tab_all:"সব ট্যুর",tab_hill:"পার্বত্য অঞ্চল",tab_beach:"সমুদ্র ও দ্বীপ",tab_nature:"হাওর ও প্রকৃতি",tab_heritage:"ঐতিহ্য ও বন্যপ্রাণী",
+t_note:"মৌসুম ও গ্রুপের আকারভেদে তারিখ ও ভাড়া বদলাতে পারে। সর্বশেষ সূচির জন্য মেসেজ করুন।",
+t_depart:"ময়মনসিংহ থেকে যাত্রা",t_pp:"জনপ্রতি",t_book:"আসন বুক করুন",
+s_eyebrow:"সেবা",s_bio:"উন্নত সেবা, সর্বোচ্চ নিরাপত্তা ও দক্ষ গাইডলাইন নিয়ে আমরা আয়োজন করি",
+s_group:"গ্রুপ ট্যুর",s_study:"স্টাডি ট্যুর",s_corp:"কর্পোরেট ট্যুর",s_family:"ফ্যামিলি ট্যুর",s_intl:"ইন্টারন্যাশনাল ট্যুর",s_pkg:"প্যাকেজ ট্যুর",s_bus:"বাস টিকিট",s_ship:"শীপ বুকিং",s_hotel:"হোটেল রিজার্ভেশন",
+w_eyebrow:"কেন MTG",w_h:"স্থানীয় আয়োজক, নিরাপদ ভ্রমণ",
+w1t:"ময়মনসিংহ থেকেই যাত্রা",w1d:"আগে ঢাকায় যেতে হবে না। নিজের শহর থেকেই রওনা দিন।",
+w2t:"নিরাপদ ভ্রমণে অঙ্গীকারবদ্ধ",w2d:"পরিকল্পিত রুট, ব্যবস্থা করা যানবাহন এবং প্রতিটি গ্রুপের জন্য দক্ষ গাইডলাইন।",
+w3t:"স্বল্প বাজেটের প্যাকেজ",w3d:"শিক্ষার্থী, পরিবার ও অফিসের জন্য সাধ্যের মধ্যে উন্নত সেবা।",
+w4t:"রিজার্ভেশন ও অনলাইন বুকিং",w4d:"হোয়াটসঅ্যাপ বা ফোনে বুক করুন। আমরা সবসময় খোলা।",
+p_eyebrow:"ফেসবুক পেজ",p_h:"ফেসবুকে MTG-এর সঙ্গে থাকুন",p_lead:"ট্যুরের আপডেট, ঘোষণা ও বুকিংয়ের তথ্য আমাদের পেজে দেওয়া হয়, যেখানে ১১ হাজার মানুষ আমাদের অনুসরণ করেন।",p_btn:"আমাদের ফেসবুক পেজ দেখুন",
+g_eyebrow:"গ্যালারি",g_h:"পথে পথে MTG",g1:"আঁকাবাঁকা পাহাড়ি সড়ক",g2:"সবুজ ধাপে ধাপে পাহাড়ের সারি",g3:"কুয়াশাঘেরা পাহাড়ি উপত্যকা ও নদী",g4:"মেঘের উচ্চতায় হাঁটার পথ ও পাহাড়ি কটেজ",g5:"খোলা জলের মাঝে হাওরের দ্বীপগ্রাম",
+g_more:"পূর্ণ ট্যুর অ্যালবামের জন্য দেখুন আমাদের",g_fb:"ফেসবুক পেজ",
+q_eyebrow:"কাস্টম ট্যুর",q_h:"আপনার দলের জন্য ট্যুর পরিকল্পনা করছেন?",q_lead:"আপনার ব্যাচ, অফিস বা পরিবারের কথা জানান, আমরা প্যাকেজ জানিয়ে উত্তর দেব।",
+q_name:"আপনার নাম",q_phone:"ফোন",q_group:"গ্রুপের ধরন",q_count:"ভ্রমণকারীর সংখ্যা",q_dest:"গন্তব্য",q_dest_ph:"যেমন: সাজেক ভ্যালি",q_date:"পছন্দের তারিখ",q_notes:"জনপ্রতি বাজেট বা অন্য তথ্য",
+q_wa:"হোয়াটসঅ্যাপে পাঠান",q_mail:"ইমেইলে পাঠান",q_fine:"ফর্ম পাঠালে তথ্যসহ হোয়াটসঅ্যাপ বা আপনার ইমেইল অ্যাপ খুলবে। এই ওয়েবসাইটে কোনো পেমেন্ট নেওয়া হয় না।",
+ft_about:"ট্রাভেল কোম্পানি। রিজার্ভেশন ও অনলাইন বুকিং, ময়মনসিংহ থেকে যাত্রা।",ft_open:"সবসময় খোলা",ft_contact:"যোগাযোগ",
+ft_addr:"কাঁচিঝুলি মোড়, আরশী এন্টারপ্রাইজের পাশে, ময়মনসিংহ, বাংলাদেশ",ft_wa:"হোয়াটসঅ্যাপ / ফোন:",ft_ph:"ফোন:",ft_links:"লিংক",ft_map:"গুগল ম্যাপে দেখুন",ft_tours:"আসন্ন ট্যুর",ft_custom:"কাস্টম ট্যুরের অনুরোধ",
+b_title:"আসনের অনুরোধ",b_seats:"আসন সংখ্যা",b_total:"আনুমানিক মোট",b_note:"এটি আনুমানিক হিসাব। আসন খালি আছে কি না এবং পেমেন্ট বা অগ্রিম সম্পর্কে MTG সরাসরি জানাবে।",b_send:"হোয়াটসঅ্যাপে অনুরোধ পাঠান",
+title:"ময়মনসিংহ ট্যুর গ্রুপ - MTG | ভ্রমণই সেরা শিক্ষক",
+n:" রাত / ",d:" দিন",
+i_busn:"নন-এসি বাস",i_busa:"এসি বাস",i_resort:"রিসোর্টে থাকা",i_hotel:"হোটেল",i_meals:"খাবার",i_bf:"সকালের নাস্তা",i_guide:"ট্যুর গাইড",i_boat:"নৌকা",i_ship:"জাহাজের টিকিট",i_perm:"প্রবেশ অনুমতি"}
+};
+
+/* t = tag key, n/d nights/days, p = estimated fare per person (BDT), img = unique photo (null = none yet) */
 var tours=[
- {n:"Sajek Valley & Khagrachari",c:"hill",tag:"Hill Tracts",d:"2 nights / 3 days",p:6500,img:"IMG_9c2ab929-60d7-4e7b-b5fb-d0c89501db6e.jpg",i:["Non-AC bus","Resort stay","Meals","Tour guide"]},
- {n:"Bandarban: Nilgiri & Nafakhum",c:"hill",tag:"Hill Tracts",d:"2 nights / 3 days",p:7200,img:"IMG_9c2ab929-60d7-4e7b-b5fb-d0c89501db6e.jpg",i:["AC bus","Hotel","Meals","Tour guide"]},
- {n:"Cox's Bazar & Marine Drive",c:"beach",tag:"Beach & Island",d:"3 nights / 4 days",p:7800,img:"IMG_27b10ad4-1ef4-4138-8b40-b6a82ee82077.jpg",i:["AC bus","Hotel","Breakfast","Tour guide"]},
- {n:"Saint Martin Island",c:"beach",tag:"Beach & Island",d:"3 nights / 4 days",p:9800,img:"IMG_27b10ad4-1ef4-4138-8b40-b6a82ee82077.jpg",i:["AC bus","Ship ticket","Resort","Meals"]},
- {n:"Tanguar Haor & Niladri Lake",c:"haor",tag:"Haor & Nature",d:"2 nights / 3 days",p:5200,img:"IMG_7f8b5a14-4235-4d04-a33f-2abdc7f16791.jpg",i:["Non-AC bus","Boat stay","Meals","Tour guide"]},
- {n:"Sylhet & Jaflong",c:"haor",tag:"Haor & Nature",d:"1 night / 2 days",p:3800,img:"IMG_7f8b5a14-4235-4d04-a33f-2abdc7f16791.jpg",i:["AC bus","Hotel","Meals","Tour guide"]}
+{id:"sajek",c:"hill",img:"IMG_9c2ab929-60d7-4e7b-b5fb-d0c89501db6e.jpg",n:2,d:3,p:6500,inc:["busn","resort","meals","guide"],
+ en:{t:"Sajek Valley & Khagrachari",x:"Cloud-level views, hill cottages and Khagrachari's hill roads."},bn:{t:"সাজেক ভ্যালি ও খাগড়াছড়ি",x:"মেঘের রাজ্য, পাহাড়ি কটেজ ও খাগড়াছড়ির পাহাড়ি পথ।"}},
+{id:"bandarban",c:"hill",img:"IMG_d8eda365-78f4-4557-8d8e-abf6ffc3faa6.jpg",n:2,d:3,p:7200,inc:["busa","hotel","meals","guide"],
+ en:{t:"Bandarban: Nilgiri & Nafakhum",x:"Mountain viewpoints at Nilgiri and the Nafakhum waterfall."},bn:{t:"বান্দরবান: নীলগিরি ও নাফাখুম",x:"নীলগিরির পাহাড়চূড়া এবং নাফাখুম জলপ্রপাত।"}},
+{id:"rangamati",c:"hill",img:"IMG_88a059d7-608c-416c-9302-27936e2ddd46.jpg",n:2,d:3,p:6800,inc:["busa","hotel","boat","guide"],
+ en:{t:"Rangamati & Kaptai Lake",x:"Boat rides on Kaptai Lake and the hanging bridge."},bn:{t:"রাঙামাটি ও কাপ্তাই লেক",x:"কাপ্তাই লেকে নৌকাভ্রমণ ও ঝুলন্ত সেতু।"}},
+{id:"coxs",c:"beach",img:"IMG_27b10ad4-1ef4-4138-8b40-b6a82ee82077.jpg",n:3,d:4,p:7800,inc:["busa","hotel","bf","guide"],
+ en:{t:"Cox's Bazar & Marine Drive",x:"The world's longest natural sea beach and the Marine Drive road."},bn:{t:"কক্সবাজার ও মেরিন ড্রাইভ",x:"বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকত ও মেরিন ড্রাইভ।"}},
+{id:"stmartin",c:"beach",img:"IMG_5a0a4fc4-bef2-4585-9487-20f16b95041d.jpg",n:3,d:4,p:9800,inc:["busa","ship","resort","meals"],
+ en:{t:"Saint Martin's Island",x:"Coral shores and clear water on Bangladesh's only coral island."},bn:{t:"সেন্ট মার্টিন দ্বীপ",x:"বাংলাদেশের একমাত্র প্রবাল দ্বীপের স্বচ্ছ জল ও সৈকত।"}},
+{id:"kuakata",c:"beach",img:"IMG_59f64037-988e-4cb6-b7bd-93c5fae0c368.webp",n:2,d:3,p:6800,inc:["busa","hotel","bf","guide"],
+ en:{t:"Kuakata Sea Beach",x:"Watch both sunrise and sunset over the sea from one beach."},bn:{t:"কুয়াকাটা সমুদ্রসৈকত",x:"একই সৈকত থেকে সমুদ্রে সূর্যোদয় ও সূর্যাস্ত দেখার সুযোগ।"}},
+{id:"tanguar",c:"nature",img:"IMG_36a9dad6-c9a4-4e4f-aa8c-fe54b0cdaf53.jpg",n:2,d:3,p:5200,inc:["busn","boat","meals","guide"],
+ en:{t:"Tanguar Haor & Niladri Lake",x:"Boat stay on the haor and the blue water of Niladri Lake."},bn:{t:"টাঙ্গুয়ার হাওর ও নীলাদ্রি লেক",x:"হাওরে নৌকায় থাকা এবং নীলাদ্রি লেকের নীল জল।"}},
+{id:"sylhet",c:"nature",img:"IMG_4b05beaf-4139-4b04-adcb-97852d3352e2.jpg",n:2,d:3,p:4500,inc:["busa","hotel","meals","guide"],
+ en:{t:"Sylhet, Jaflong & Ratargul",x:"Stone-bed river at Jaflong and the swamp forest of Ratargul."},bn:{t:"সিলেট, জাফলং ও রাতারগুল",x:"জাফলংয়ের পাথুরে নদী এবং রাতারগুলের জলাবন।"}},
+{id:"srimangal",c:"nature",img:"IMG_5b45f4ee-7de9-4044-82de-b643f854de8d.jpg",n:1,d:2,p:3500,inc:["busa","hotel","meals","guide"],
+ en:{t:"Srimangal Tea Gardens",x:"Walk through tea estates in the tea capital of Bangladesh."},bn:{t:"শ্রীমঙ্গল চা-বাগান",x:"বাংলাদেশের চায়ের রাজধানীর চা-বাগানে হাঁটাহাঁটি।"}},
+{id:"sundarbans",c:"heritage",img:"IMG_3fb082bb-06f3-4388-b95f-729f352e49c0.jpg",n:3,d:4,p:8500,inc:["busa","boat","perm","guide"],
+ en:{t:"Sundarbans Mangrove Forest",x:"Launch trip through the world's largest mangrove forest."},bn:{t:"সুন্দরবন ম্যানগ্রোভ বন",x:"বিশ্বের বৃহত্তম ম্যানগ্রোভ বনে লঞ্চে ভ্রমণ।"}},
+{id:"birishiri",c:"heritage",img:"IMG_36990ae5-e3d2-455d-a5a5-8c68f7acf53e.jpg",n:1,d:2,p:2800,inc:["busn","meals","guide"],
+ en:{t:"Birishiri & Susang Durgapur",x:"Blue-green Someshwari river and hills near the Meghalaya border."},bn:{t:"বিরিশিরি ও সুসং দুর্গাপুর",x:"মেঘালয় সীমান্তের কাছে সোমেশ্বরী নদী ও পাহাড়ের সৌন্দর্য।"}},
+/* TODO: add Paharpur/Mahasthangarh/Sixty Dome Mosque filename in img below (do not reuse another card's photo) */
+{id:"paharpur",c:"heritage",img:null,n:2,d:3,p:4200,inc:["busa","hotel","meals","guide"],
+ en:{t:"Paharpur, Mahasthangarh & Sixty Dome Mosque",x:"UNESCO-listed Buddhist ruins and ancient heritage sites."},bn:{t:"পাহাড়পুর, মহাস্থানগড় ও ষাট গম্বুজ মসজিদ",x:"ইউনেস্কো স্বীকৃত বৌদ্ধ বিহার ও প্রাচীন ঐতিহ্যস্থান।"}}
 ];
-function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 
-var grid=document.getElementById("tourGrid");
-function render(f){
-  grid.innerHTML=tours.map(function(t,k){return{t:t,k:k}}).filter(function(o){return f==="all"||o.t.c===f}).map(function(o){
-    var t=o.t;
-    return '<article class="card"><div class="ph"><span class="tag">'+esc(t.tag)+'</span><img src="'+t.img+'" alt="'+esc(t.n)+'" loading="lazy"></div>'+
-    '<div class="cb"><h3>'+esc(t.n)+'</h3><div class="meta">'+t.d+' &middot; Departs from Mymensingh</div>'+
-    '<ul class="inc">'+t.i.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul>'+
-    '<div class="cf"><div class="price">'+money(t.p)+'<small>per person</small></div>'+
-    '<button class="btn btn-sun" data-book="'+o.k+'">Book seat</button></div></div></article>';
+function T(k){return I18N[lang][k]||I18N.en[k]||k}
+function num(n){return n.toLocaleString(lang==="bn"?"bn-BD":"en-IN")}
+function money(n){return"\u09F3"+num(n)}
+function waLink(t){return"https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function dur(t){return num(t.n)+T("n")+num(t.d)+T("d")}
+
+var grid=document.getElementById("tourGrid"),filter="all";
+function render(){
+  grid.innerHTML=tours.map(function(t,k){return{t:t,k:k}}).filter(function(o){return filter==="all"||o.t.c===filter}).map(function(o){
+    var t=o.t,L=t[lang],img=t.img?'<img src="'+t.img+'" alt="'+esc(L.t)+'" loading="lazy">':"";
+    return '<article class="card"><div class="ph'+(t.img?"":" noimg")+'" data-label="'+esc(L.t)+'"><span class="tag">'+esc(T("tab_"+t.c))+'</span>'+img+'</div>'+
+    '<div class="cb"><h3>'+esc(L.t)+'</h3><p class="desc">'+esc(L.x)+'</p><div class="meta">'+dur(t)+' &middot; '+T("t_depart")+'</div>'+
+    '<ul class="inc">'+t.inc.map(function(x){return"<li>"+T("i_"+x)+"</li>"}).join("")+'</ul>'+
+    '<div class="cf"><div class="price">'+money(t.p)+'<small>'+T("t_pp")+'</small></div>'+
+    '<button class="btn btn-sun" data-book="'+o.k+'">'+T("t_book")+'</button></div></div></article>';
   }).join("");
 }
-render("all");
+
+function applyLang(l,save){
+  lang=l;document.documentElement.lang=l;
+  if(save){try{localStorage.setItem("mtgLang",l)}catch(e){}}
+  document.querySelectorAll("[data-i]").forEach(function(el){el.textContent=T(el.dataset.i)});
+  document.querySelectorAll("[data-ph]").forEach(function(el){el.placeholder=T(el.dataset.ph)});
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+  document.getElementById("fFollowing").textContent=num(6);
+  document.title=T("title");
+  render();
+  if(cur){setTrip();updateTotal()}
+}
+document.querySelector(".lang").addEventListener("click",function(e){var b=e.target.closest("button");if(b)applyLang(b.dataset.l,true)});
+
 document.getElementById("tabs").addEventListener("click",function(e){
   var b=e.target.closest(".tab");if(!b)return;
   document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-pressed","false")});
-  b.setAttribute("aria-pressed","true");render(b.dataset.f);
+  b.setAttribute("aria-pressed","true");filter=b.dataset.f;render();
 });
 
 /* image fallback */
-document.addEventListener("error",function(e){
-  var im=e.target;
-  if(im.tagName==="IMG"){im.style.display="none";var p=im.closest(".ph");if(p)p.classList.add("broken")}
-},true);
-document.querySelectorAll("img").forEach(function(im){
-  if(im.complete&&im.naturalWidth===0){im.style.display="none";var p=im.closest(".ph");if(p)p.classList.add("broken")}
-});
+function broke(im){im.style.display="none";var p=im.closest(".ph");if(p)p.classList.add("broken")}
+document.addEventListener("error",function(e){if(e.target.tagName==="IMG")broke(e.target)},true);
+document.querySelectorAll("img").forEach(function(im){if(im.complete&&im.naturalWidth===0)broke(im)});
 
-/* whatsapp links */
-document.querySelectorAll("[data-wa]").forEach(function(a){
-  a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener";
-});
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 
 /* booking modal */
 var modal=document.getElementById("modal"),bookName=document.getElementById("bookName"),bookSeats=document.getElementById("bookSeats"),bookTotal=document.getElementById("bookTotal"),cur=null,lastBtn=null;
 function seats(){var s=parseInt(bookSeats.value,10);return s>0?s:1}
 function updateTotal(){if(cur)bookTotal.textContent=money(cur.p*seats())}
+function setTrip(){document.getElementById("mTrip").textContent=cur[lang].t+" ("+dur(cur)+") - "+money(cur.p)+" "+T("t_pp")}
 function openModal(k,btn){
-  cur=tours[k];lastBtn=btn;
-  document.getElementById("mTrip").textContent=cur.n+" ("+cur.d+") - "+money(cur.p)+" per person";
-  bookSeats.value=1;updateTotal();
+  cur=tours[k];lastBtn=btn;setTrip();bookSeats.value=1;updateTotal();
   modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.classList.add("lock");
   setTimeout(function(){bookName.focus()},30);
 }
 function closeModal(){
   modal.classList.remove("open");modal.setAttribute("aria-hidden","true");document.body.classList.remove("lock");
-  if(lastBtn)lastBtn.focus();
+  cur=null;if(lastBtn)lastBtn.focus();
 }
 grid.addEventListener("click",function(e){var b=e.target.closest("[data-book]");if(b)openModal(+b.dataset.book,b)});
 bookSeats.addEventListener("input",updateTotal);
@@ -398,13 +492,14 @@ document.getElementById("bookGo").addEventListener("click",function(){
   var n=bookName.value.trim();
   if(!n){bookName.focus();return}
   var s=seats();
-  window.open(waLink("Assalamu Alaikum MTG,\nI would like to request seats for this tour.\n\nTour: "+cur.n+" ("+cur.d+")\nName: "+n+"\nSeats: "+s+"\nPrice per person: "+money(cur.p)+"\nEstimated total: "+money(cur.p*s)+"\n\nPlease confirm seat availability and send payment/advance instructions. Thank you."),"_blank","noopener");
+  window.open(waLink("Assalamu Alaikum MTG,\nI would like to request seats for this tour.\n\nTour: "+cur.en.t+" ("+cur.n+" nights / "+cur.d+" days)\nName: "+n+"\nSeats: "+s+"\nFare per person: BDT "+cur.p.toLocaleString("en-IN")+"\nEstimated total: BDT "+(cur.p*s).toLocaleString("en-IN")+"\n\nPlease confirm seat availability and send payment/advance instructions. Thank you."),"_blank","noopener");
 });
 
 /* inquiry */
 function val(id){return document.getElementById(id).value.trim()}
 function buildInquiryMessage(){
-  return "Assalamu Alaikum MTG,\nCustom tour inquiry:\n\nName: "+val("inqName")+"\nPhone: "+val("inqPhone")+"\nGroup type: "+val("inqGroup")+"\nTravelers: "+val("inqCount")+"\nDestination: "+(val("inqDest")||"Not decided")+"\nPreferred date: "+(val("inqDate")||"Flexible")+"\nNotes: "+(val("inqNotes")||"-")+"\n\nPlease share a package and confirm availability and payment/advance instructions. Thank you.";
+  var g=document.getElementById("inqGroup"),grp=I18N.en[g.options[g.selectedIndex].dataset.i];
+  return "Assalamu Alaikum MTG,\nCustom tour inquiry:\n\nName: "+val("inqName")+"\nPhone: "+val("inqPhone")+"\nGroup type: "+grp+"\nTravelers: "+val("inqCount")+"\nDestination: "+(val("inqDest")||"Not decided")+"\nPreferred date: "+(val("inqDate")||"Flexible")+"\nNotes: "+(val("inqNotes")||"-")+"\n\nPlease share a package and confirm availability and payment/advance instructions. Thank you.";
 }
 var form=document.getElementById("inqForm");
 form.addEventListener("submit",function(e){e.preventDefault();window.open(waLink(buildInquiryMessage()),"_blank","noopener")});
@@ -415,13 +510,14 @@ document.getElementById("mailBtn").addEventListener("click",function(){
 
 /* mobile nav */
 var nav=document.getElementById("nav"),burger=document.getElementById("burger");
-function setNav(o){nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu")}
+function setNav(o){nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o)}
 burger.addEventListener("click",function(e){e.stopPropagation();setNav(!nav.classList.contains("open"))});
 nav.addEventListener("click",function(e){if(e.target.closest("a"))setNav(false)});
 document.addEventListener("click",function(e){if(nav.classList.contains("open")&&!nav.contains(e.target)&&!burger.contains(e.target))setNav(false)});
-document.addEventListener("keydown",function(e){
-  if(e.key==="Escape"){if(modal.classList.contains("open"))closeModal();setNav(false)}
-});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(modal.classList.contains("open"))closeModal();setNav(false)}});
+
+var saved="en";try{saved=localStorage.getItem("mtgLang")||"en"}catch(e){}
+applyLang(saved==="bn"?"bn":"en",false);
 })();
 </script>
 </body>
