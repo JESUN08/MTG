@@ -68,7 +68,7 @@ nav a{padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}nav a
 .tab[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.card .ph{height:180px}
+.card .ph{aspect-ratio:16/10;height:auto}
 .card .tag{position:absolute;left:12px;top:12px;z-index:2;background:#fff;color:var(--navy);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:6px}
 .cb{padding:18px;display:flex;flex-direction:column;gap:9px;flex:1}
 .cb h3{font-size:1.06rem;line-height:1.35}
@@ -84,8 +84,8 @@ nav a{padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}nav a
 .svc div{background:#fff;border:1px solid var(--line);border-left:3px solid var(--sky);border-radius:8px;padding:14px 18px;font-weight:700}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
 .split>.ph{height:380px;border-radius:12px}
-.split>.ph.shot{height:auto;aspect-ratio:3/4;max-height:540px;background:#fff;border:1px solid var(--line)}
-.split>.ph.shot img{object-fit:contain}
+.split>.ph.shot{height:auto;background:transparent;border:1px solid var(--line)}
+.split>.ph.shot img{width:100%;height:auto;object-fit:cover}
 .pts{list-style:none;margin-top:20px;display:grid;gap:16px}
 .pts b{display:block}.pts span{color:var(--muted);font-size:.92rem}
 .gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:26px}
@@ -131,7 +131,7 @@ nav.open{display:block}
 nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
 .right>.btn{display:none}
 .split,.fg,.form{grid-template-columns:1fr}
-.split{gap:24px}.split>.ph{height:260px}.split>.ph.shot{max-height:none;aspect-ratio:3/4}
+.split{gap:24px}.split>.ph{height:260px}.split>.ph.shot{height:auto}
 .gal{grid-template-columns:1fr 1fr}.gal figure,.gal figure:nth-child(n+4){grid-column:auto}.gal figure:first-child{grid-column:1/-1}
 .gal .ph{height:200px}
 .hero{min-height:80vh;padding-top:100px}
@@ -201,7 +201,6 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
     <button class="tab" data-f="nature" aria-pressed="false" data-i="tab_nature">Haor &amp; Nature</button>
     <button class="tab" data-f="heritage" aria-pressed="false" data-i="tab_heritage">Heritage &amp; Wildlife</button>
   </div>
-  <!-- TODO: add Paharpur/Mahasthangarh/Sixty Dome Mosque filename (see tour id "paharpur" in the script) -->
   <div class="grid" id="tourGrid"></div>
   <p class="note" data-i="t_note">Dates and fares can change by season and group size. Message us for the latest schedule.</p>
 </div>
@@ -221,7 +220,7 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
 
 <section id="why">
 <div class="wrap split">
-  <div class="ph"><img src="IMG_7b9bbf30-fea9-4b6d-8866-977576d263d7.jpg" alt="Scenic view from an MTG trip" loading="lazy"></div>
+  <div class="ph shot"><img src="Screenshot_20261210_201834_Facebook.jpg" alt="Mymensingh Tour Group - MTG Facebook page" loading="lazy"></div>
   <div>
     <div class="eyebrow" data-i="w_eyebrow">Why MTG</div>
     <h2 data-i="w_h">Local organisers, safe travel</h2>
@@ -232,18 +231,6 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
       <li><b data-i="w4t">Reservations &amp; online booking</b><span data-i="w4d">Book by WhatsApp or phone. We are always open.</span></li>
     </ul>
   </div>
-</div>
-</section>
-
-<section id="page" class="alt">
-<div class="wrap split">
-  <div>
-    <div class="eyebrow" data-i="p_eyebrow">Facebook page</div>
-    <h2 data-i="p_h">Follow MTG on Facebook</h2>
-    <p class="lead" data-i="p_lead">Trip updates, announcements and booking enquiries are posted on our page, followed by 11K people.</p>
-    <p class="lead" style="margin-top:14px"><a href="https://www.facebook.com/mymensinghtourgroup/" target="_blank" rel="noopener" class="btn btn-sun" data-i="p_btn">Visit our Facebook page</a></p>
-  </div>
-  <div class="ph shot"><img src="Screenshot_20261210_201834_Facebook.jpg" alt="Mymensingh Tour Group - MTG Facebook page" loading="lazy"></div>
 </div>
 </section>
 
@@ -356,7 +343,6 @@ w1t:"Departures from Mymensingh",w1d:"No need to go to Dhaka first. Board in you
 w2t:"Committed to safe travel",w2d:"Planned routes, arranged transport and expert guidelines for every group.",
 w3t:"Budget-friendly packages",w3d:"Quality service at fares that work for students, families and offices.",
 w4t:"Reservations & online booking",w4d:"Book by WhatsApp or phone. We are always open.",
-p_eyebrow:"Facebook page",p_h:"Follow MTG on Facebook",p_lead:"Trip updates, announcements and booking enquiries are posted on our page, followed by 11K people.",p_btn:"Visit our Facebook page",
 g_eyebrow:"Gallery",g_h:"On the road with MTG",g1:"Winding hill highway route",g2:"Green terraced hill ridges",g3:"Misty mountain valley and river",g4:"Cloud-level walkway and hill cottages",g5:"Haor island village on open water",
 g_more:"See full trip albums on our",g_fb:"Facebook page",
 q_eyebrow:"Custom tour",q_h:"Planning a trip for your group?",q_lead:"Tell us about your batch, office or family and we will reply with a package.",
@@ -382,7 +368,6 @@ w1t:"ময়মনসিংহ থেকেই যাত্রা",w1d:"আগ
 w2t:"নিরাপদ ভ্রমণে অঙ্গীকারবদ্ধ",w2d:"পরিকল্পিত রুট, ব্যবস্থা করা যানবাহন এবং প্রতিটি গ্রুপের জন্য দক্ষ গাইডলাইন।",
 w3t:"স্বল্প বাজেটের প্যাকেজ",w3d:"শিক্ষার্থী, পরিবার ও অফিসের জন্য সাধ্যের মধ্যে উন্নত সেবা।",
 w4t:"রিজার্ভেশন ও অনলাইন বুকিং",w4d:"হোয়াটসঅ্যাপ বা ফোনে বুক করুন। আমরা সবসময় খোলা।",
-p_eyebrow:"ফেসবুক পেজ",p_h:"ফেসবুকে MTG-এর সঙ্গে থাকুন",p_lead:"ট্যুরের আপডেট, ঘোষণা ও বুকিংয়ের তথ্য আমাদের পেজে দেওয়া হয়, যেখানে ১১ হাজার মানুষ আমাদের অনুসরণ করেন।",p_btn:"আমাদের ফেসবুক পেজ দেখুন",
 g_eyebrow:"গ্যালারি",g_h:"পথে পথে MTG",g1:"আঁকাবাঁকা পাহাড়ি সড়ক",g2:"সবুজ ধাপে ধাপে পাহাড়ের সারি",g3:"কুয়াশাঘেরা পাহাড়ি উপত্যকা ও নদী",g4:"মেঘের উচ্চতায় হাঁটার পথ ও পাহাড়ি কটেজ",g5:"খোলা জলের মাঝে হাওরের দ্বীপগ্রাম",
 g_more:"পূর্ণ ট্যুর অ্যালবামের জন্য দেখুন আমাদের",g_fb:"ফেসবুক পেজ",
 q_eyebrow:"কাস্টম ট্যুর",q_h:"আপনার দলের জন্য ট্যুর পরিকল্পনা করছেন?",q_lead:"আপনার ব্যাচ, অফিস বা পরিবারের কথা জানান, আমরা প্যাকেজ জানিয়ে উত্তর দেব।",
@@ -420,8 +405,7 @@ var tours=[
  en:{t:"Sundarbans Mangrove Forest",x:"Launch trip through the world's largest mangrove forest."},bn:{t:"সুন্দরবন ম্যানগ্রোভ বন",x:"বিশ্বের বৃহত্তম ম্যানগ্রোভ বনে লঞ্চে ভ্রমণ।"}},
 {id:"birishiri",c:"heritage",img:"IMG_36990ae5-e3d2-455d-a5a5-8c68f7acf53e.jpg",n:1,d:2,p:2800,inc:["busn","meals","guide"],
  en:{t:"Birishiri & Susang Durgapur",x:"Blue-green Someshwari river and hills near the Meghalaya border."},bn:{t:"বিরিশিরি ও সুসং দুর্গাপুর",x:"মেঘালয় সীমান্তের কাছে সোমেশ্বরী নদী ও পাহাড়ের সৌন্দর্য।"}},
-/* TODO: add Paharpur/Mahasthangarh/Sixty Dome Mosque filename in img below (do not reuse another card's photo) */
-{id:"paharpur",c:"heritage",img:null,n:2,d:3,p:4200,inc:["busa","hotel","meals","guide"],
+{id:"paharpur",c:"heritage",img:"IMG_b67065ca-1b63-484e-8973-08c22f15fbdb.jpg",n:2,d:3,p:4200,inc:["busa","hotel","meals","guide"],
  en:{t:"Paharpur, Mahasthangarh & Sixty Dome Mosque",x:"UNESCO-listed Buddhist ruins and ancient heritage sites."},bn:{t:"পাহাড়পুর, মহাস্থানগড় ও ষাট গম্বুজ মসজিদ",x:"ইউনেস্কো স্বীকৃত বৌদ্ধ বিহার ও প্রাচীন ঐতিহ্যস্থান।"}}
 ];
 
