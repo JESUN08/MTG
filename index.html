@@ -5,10 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mymensingh Tour Group - MTG | Travel Is The Best Teacher</title>
 <meta name="description" content="Nationwide tour packages from Mymensingh: group, study, corporate, family and international tours, bus tickets, ship booking and hotel reservation.">
+<meta name="google-site-verification" content="YOUR_GOOGLE_SITE_VERIFICATION_CODE">
 <link rel="icon" href="FB_IMG_1796884726202.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+</script>
 <style>
 :root{--navy:#0B1B36;--sky:#00AEEF;--sun:#F7941D;--bg:#F8FAFC;--line:#E2E8F0;--muted:#526077;--wa:#1FAF57}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -36,7 +44,7 @@ h2{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:800;line-height:1.25}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:8px;border:1px solid transparent;font-weight:700;font-size:.95rem;cursor:pointer;transition:background .15s;text-align:center}
 .btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#188f47}
 .btn-sun{background:var(--sun);color:#1b1305}.btn-sun:hover{background:#e08410}
-.btn-line{border-color:rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-line{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.72);color:#fff}.btn-line:hover{background:rgba(255,255,255,.24);color:#fff}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 .ph{position:relative;overflow:hidden;background:var(--navy)}
 .ph img{width:100%;height:100%;object-fit:cover}
@@ -128,7 +136,8 @@ footer .brand{color:#fff;margin-bottom:12px}
 .box h3{font-size:1.2rem;padding-right:34px}
 .box .trip{color:var(--muted);font-size:.9rem;margin:2px 0 16px}
 .box label{color:var(--navy)}
-.box input{background:var(--bg);border-color:var(--line);margin-bottom:12px}
+.box input,.box textarea{background:var(--bg);border-color:var(--line);margin-bottom:12px}
+.box textarea{resize:vertical}
 .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;background:none;font-size:1.6rem;cursor:pointer;border-radius:8px}.x:hover{background:var(--bg)}
 .tot{display:flex;justify-content:space-between;background:var(--bg);border:1px solid var(--line);padding:10px 14px;border-radius:8px;font-weight:700;margin-bottom:10px}
 .tn{font-size:.8rem;color:var(--muted);margin-bottom:14px}
@@ -181,7 +190,6 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
 </header>
 
 <main id="top">
-<!-- Hero banner is loaded directly from GitHub repository/pages (IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg) -->
 <section class="hero" data-source="github-hero">
   <div class="ph"><img id="heroBannerImg" src="IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg" data-github-src="IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg" alt="Scenic destination in Bangladesh"></div>
   <div class="wrap">
@@ -194,9 +202,7 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
       <a class="btn btn-line" data-wa="Assalamu Alaikum MTG, I would like to chat about a trip." data-i="cta_chat">Chat on WhatsApp</a>
     </div>
     <div class="facts">
-      <div><b>11K</b><span data-i="f_followers">Followers</span></div>
-      <div><b id="fFollowing">6</b><span data-i="f_following">Following</span></div>
-      <div><b>779</b><span data-i="f_posts">Posts</span></div>
+      <div><b id="fFollowers">11K</b><span data-i="f_followers">Followers</span></div>
       <div><b data-i="f_open_b">Always open</b><span data-i="f_open_s">Reservations &amp; online booking</span></div>
     </div>
   </div>
@@ -303,7 +309,7 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
       </ul>
     </div>
   </div>
-  <div class="copy">&copy; 2026 Mymensingh Tour Group - MTG</div>
+  <div class="copy" id="copyYear">&copy; 2026 Mymensingh Tour Group - MTG</div>
 </div>
 </footer>
 
@@ -318,8 +324,14 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
     <div class="trip" id="mTrip"></div>
     <label for="bookName" data-i="q_name">Your name</label>
     <input id="bookName" autocomplete="name">
+    <label for="bookPhone" data-i="q_phone">Phone</label>
+    <input id="bookPhone" type="tel" autocomplete="tel" data-ph="b_phone_ph" placeholder="e.g. 017XXXXXXXX">
+    <label for="bookAddress" data-i="b_address">Address</label>
+    <input id="bookAddress" autocomplete="street-address" data-ph="b_address_ph" placeholder="e.g. Mymensingh">
     <label for="bookSeats" data-i="b_seats">Number of seats</label>
     <input id="bookSeats" type="number" min="1" max="60" value="1" inputmode="numeric">
+    <label for="bookNote" data-i="b_note_label">Note</label>
+    <textarea id="bookNote" rows="2" data-ph="b_note_ph" placeholder="Any preference or message..."></textarea>
     <div class="tot"><span data-i="b_total">Estimated total</span><span id="bookTotal"></span></div>
     <p class="tn" data-i="b_note">This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.</p>
     <button class="btn btn-wa" style="width:100%" id="bookGo" data-i="b_send">Send request on WhatsApp</button>
@@ -328,22 +340,44 @@ nav ul{flex-direction:column;gap:0;font-size:.95rem}nav a{display:block;padding:
 
 <script>
 (function(){
-var SHEET_ID="1X55cm3nEeGt7p8n5ZXkur4W7UJhbv3XfV9kJexLEmHM";
+var SHEET_ID="15pFH1k2AnsYn0trk17VAc17Lpzc1Yg_sO7FE0l9Vd6w";
 var GITHUB_HERO_FILE="IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg";
 var GITHUB_HERO_RAW_URL="https://raw.githubusercontent.com/JESUN08/MTG/main/"+GITHUB_HERO_FILE;
 var NUM="8801989977505",MAIL="mtgoffice@gmail.com";
 var lang="en";
 
-/* 100% Sheet-driven state for Tours, Services, and Gallery (hero banner stays directly on GitHub) */
+var FALLBACK_SERVICES=[
+  {en:"Group Tour",bn:"গ্রুপ ট্যুর"},
+  {en:"Study Tour",bn:"স্টাডি ট্যুর"},
+  {en:"Corporate Tour",bn:"কর্পোরেট ট্যুর"},
+  {en:"Family Tour",bn:"ফ্যামিলি ট্যুর"},
+  {en:"International Tour",bn:"ইন্টারন্যাশনাল ট্যুর"},
+  {en:"Package Tour",bn:"প্যাকেজ ট্যুর"},
+  {en:"Bus Ticket",bn:"বাস টিকিট"},
+  {en:"Ship Booking",bn:"শীপ বুকিং"},
+  {en:"Hotel Reservation",bn:"হোটেল রিজার্ভেশন"}
+];
+
+var FALLBACK_GALLERY=[
+  {img:"FB_IMG_1796911876964.jpg",en:"Winding hill highway route",bn:"আঁকাবাঁকা পাহাড়ি সড়ক"},
+  {img:"FB_IMG_1796911885971.jpg",en:"Green terraced hill ridges",bn:"সবুজ ধাপে ধাপে পাহাড়ের সারি"},
+  {img:"FB_IMG_1796911891648.jpg",en:"Misty mountain valley and river",bn:"কুয়াশাঘেরা পাহাড়ি উপত্যকা ও নদী"},
+  {img:"FB_IMG_1796911905430.jpg",en:"Cloud-level walkway and hill cottages",bn:"মেঘের উচ্চতায় হাঁটার পথ ও পাহাড়ি কটেজ"},
+  {img:"FB_IMG_1796912392243.jpg",en:"Haor island village on open water",bn:"খোলা জলের মাঝে হাওরের দ্বীপগ্রাম"}
+];
+
 var tours=[];
-var services=[];
-var gallery=[];
+var services=FALLBACK_SERVICES.slice();
+var gallery=FALLBACK_GALLERY.slice();
+var followersCount="11K";
+var copyrightYear="2026";
+var heroBannerSrc=GITHUB_HERO_FILE;
 var sheetStatus="loading"; // loading | loaded | error
 
 var I18N={
 en:{nav_tours:"Tours",nav_services:"Services",nav_why:"Why MTG",nav_gallery:"Gallery",nav_contact:"Contact",nav_book:"Book via WhatsApp",
 safe:"We Are Committed To Safe Travel",mission:"Nationwide tour packages with expert tour guidelines and quality service on a budget.",
-cta_view:"View upcoming tours",cta_chat:"Chat on WhatsApp",f_followers:"Followers",f_following:"Following",f_posts:"Posts",f_open_b:"Always open",f_open_s:"Reservations & online booking",
+cta_view:"View upcoming tours",cta_chat:"Chat on WhatsApp",f_followers:"Followers",f_open_b:"Always open",f_open_s:"Reservations & online booking",
 t_eyebrow:"Upcoming tours",t_h:"Choose your trip",t_lead:"All trips depart from Mymensingh. Fares are per person; MTG confirms seat availability and payment details after you send a request.",
 tab_all:"All trips",tab_hill:"Hill Tracts",tab_beach:"Beach & Island",tab_nature:"Haor & Nature",tab_heritage:"Heritage & Wildlife",
 t_note:"Dates and fares can change by season and group size. Message us for the latest schedule.",
@@ -362,21 +396,15 @@ q_name:"Your name",q_phone:"Phone",q_group:"Group type",q_count:"Number of trave
 q_wa:"Send on WhatsApp",q_mail:"Send by email",q_fine:"Sending this form opens WhatsApp or your email app with the details filled in. No payment is taken on this website.",
 ft_about:"Travel company. Reservations and online booking, departures from Mymensingh.",ft_open:"Always open",ft_contact:"Contact",
 ft_addr:"Kanchijuli Mur, near Arshi Enterprise, Mymensingh, Bangladesh",ft_wa:"WhatsApp / Phone:",ft_ph:"Phone:",ft_links:"Links",ft_map:"Open in Google Maps",ft_tours:"Upcoming tours",ft_custom:"Custom tour request",
-b_title:"Request a seat",b_seats:"Number of seats",b_total:"Estimated total",b_note:"This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.",b_send:"Send request on WhatsApp",
+b_title:"Request a seat",b_address:"Address",b_address_ph:"e.g. Kanchijuli, Mymensingh",b_phone_ph:"e.g. 017XXXXXXXX",b_seats:"Number of seats",b_note_label:"Note",b_note_ph:"Any preference or message...",b_total:"Estimated total",b_note:"This is an estimate. MTG confirms seat availability and gives payment or advance instructions directly.",b_send:"Send request on WhatsApp",
 title:"Mymensingh Tour Group - MTG | Travel Is The Best Teacher",
 n:" nights / ",d:" days",
 loading_tours:"Loading tours from Google Sheet...",
 empty_tours:"No active tours found in the Google Sheet yet.",
-error_tours:"Unable to load tours from Google Sheet right now.",
-loading_services:"Loading services from Google Sheet...",
-empty_services:"No services added to the Google Sheet yet.",
-error_services:"Unable to load services from Google Sheet right now.",
-loading_gallery:"Loading gallery photos from Google Sheet...",
-empty_gallery:"No gallery photos added to the Google Sheet yet.",
-error_gallery:"Unable to load gallery photos from Google Sheet right now."},
+error_tours:"Unable to load tours from Google Sheet right now."},
 bn:{nav_tours:"ট্যুর",nav_services:"সেবা",nav_why:"কেন MTG",nav_gallery:"গ্যালারি",nav_contact:"যোগাযোগ",nav_book:"হোয়াটসঅ্যাপে বুক করুন",
 safe:"নিরাপদ ভ্রমণে আমরা অঙ্গীকারবদ্ধ",mission:"স্বল্প বাজেটে আমরাই দিচ্ছি দক্ষ ট্যুর গাইডলাইন, উন্নত সেবা নিয়ে দেশব্যাপী ট্যুর প্যাকেজ",
-cta_view:"আসন্ন ট্যুর দেখুন",cta_chat:"হোয়াটসঅ্যাপে চ্যাট করুন",f_followers:"ফলোয়ার",f_following:"ফলোইং",f_posts:"পোস্ট",f_open_b:"সবসময় খোলা",f_open_s:"রিজার্ভেশন ও অনলাইন বুকিং",
+cta_view:"আসন্ন ট্যুর দেখুন",cta_chat:"হোয়াটসঅ্যাপে চ্যাট করুন",f_followers:"ফলোয়ার",f_open_b:"সবসময় খোলা",f_open_s:"রিজার্ভেশন ও অনলাইন বুকিং",
 t_eyebrow:"আসন্ন ট্যুর",t_h:"আপনার ট্যুর বেছে নিন",t_lead:"সব ট্যুর ময়মনসিংহ থেকে ছাড়ে। ভাড়া জনপ্রতি; অনুরোধ পাঠানোর পর আসন খালি আছে কি না এবং পেমেন্টের তথ্য MTG নিজে নিশ্চিত করবে।",
 tab_all:"সব ট্যুর",tab_hill:"পার্বত্য অঞ্চল",tab_beach:"সমুদ্র ও দ্বীপ",tab_nature:"হাওর ও প্রকৃতি",tab_heritage:"ঐতিহ্য ও বন্যপ্রাণী",
 t_note:"মৌসুম ও গ্রুপের আকারভেদে তারিখ ও ভাড়া বদলাতে পারে। সর্বশেষ সূচির জন্য মেসেজ করুন।",
@@ -395,18 +423,12 @@ q_name:"আপনার নাম",q_phone:"ফোন",q_group:"গ্রুপ�
 q_wa:"হোয়াটসঅ্যাপে পাঠান",q_mail:"ইমেইলে পাঠান",q_fine:"ফর্ম পাঠালে তথ্যসহ হোয়াটসঅ্যাপ বা আপনার ইমেইল অ্যাপ খুলবে। এই ওয়েবসাইটে কোনো পেমেন্ট নেওয়া হয় না।",
 ft_about:"ট্রাভেল কোম্পানি। রিজার্ভেশন ও অনলাইন বুকিং, ময়মনসিংহ থেকে যাত্রা।",ft_open:"সবসময় খোলা",ft_contact:"যোগাযোগ",
 ft_addr:"কাঁচিঝুলি মোড়, আরশী এন্টারপ্রাইজের পাশে, ময়মনসিংহ, বাংলাদেশ",ft_wa:"হোয়াটসঅ্যাপ / ফোন:",ft_ph:"ফোন:",ft_links:"লিংক",ft_map:"গুগল ম্যাপে দেখুন",ft_tours:"আসন্ন ট্যুর",ft_custom:"কাস্টম ট্যুরের অনুরোধ",
-b_title:"আসনের অনুরোধ",b_seats:"আসন সংখ্যা",b_total:"আনুমানিক মোট",b_note:"এটি আনুমানিক হিসাব। আসন খালি আছে কি না এবং পেমেন্ট বা অগ্রিম সম্পর্কে MTG সরাসরি জানাবে।",b_send:"হোয়াটসঅ্যাপে অনুরোধ পাঠান",
+b_title:"আসনের অনুরোধ",b_address:"ঠিকানা",b_address_ph:"যেমন: কাঁচিঝুলি, ময়মনসিংহ",b_phone_ph:"যেমন: ০১৭XXXXXXXX",b_seats:"আসন সংখ্যা",b_note_label:"নোট / মন্তব্য",b_note_ph:"কোনো বিশেষ অনুরোধ বা তথ্য থাকলে লিখুন...",b_total:"আনুমানিক মোট",b_note:"এটি আনুমানিক হিসাব। আসন খালি আছে কি না এবং পেমেন্ট বা অগ্রিম সম্পর্কে MTG সরাসরি জানাবে।",b_send:"হোয়াটসঅ্যাপে অনুরোধ পাঠান",
 title:"ময়মনসিংহ ট্যুর গ্রুপ - MTG | ভ্রমণই সেরা শিক্ষক",
 n:" রাত / ",d:" দিন",
 loading_tours:"গুগল শিট থেকে ট্যুর লোড হচ্ছে...",
 empty_tours:"গুগল শিটে এখনো কোনো সক্রিয় ট্যুর যোগ করা হয়নি।",
-error_tours:"এই মুহূর্তে গুগল শিট থেকে ট্যুর লোড করা যাচ্ছে না।",
-loading_services:"গুগল শিট থেকে সেবা লোড হচ্ছে...",
-empty_services:"গুগল শিটে এখনো কোনো সেবা যোগ করা হয়নি।",
-error_services:"এই মুহূর্তে গুগল শিট থেকে সেবা লোড করা যাচ্ছে না।",
-loading_gallery:"গুগল শিট থেকে গ্যালারির ছবি লোড হচ্ছে...",
-empty_gallery:"গুগল শিটে এখনো কোনো গ্যালারির ছবি যোগ করা হয়নি।",
-error_gallery:"এই মুহূর্তে গুগল শিট থেকে গ্যালারির ছবি লোড করা যাচ্ছে না।"}
+error_tours:"এই মুহূর্তে গুগল শিট থেকে ট্যুর লোড করা যাচ্ছে না।"}
 };
 
 function T(k){return I18N[lang][k]||I18N.en[k]||k}
@@ -420,6 +442,26 @@ function num(n){
   if(lang==="bn")return toBanglaDigits(raw.toLocaleString("en-IN"));
   return raw.toLocaleString("en-IN");
 }
+function formatFollowersDisplay(val){
+  var s=String(val==null?"":val).trim();
+  if(!s)return lang==="bn"?toBanglaDigits("11K"):"11K";
+  var numOnly=s.replace(/,/g,"");
+  if(/^\d+(\.\d+)?$/.test(numOnly)){
+    return num(Number(numOnly));
+  }
+  return lang==="bn"?toBanglaDigits(s):s;
+}
+function renderFollowersStat(){
+  var el=document.getElementById("fFollowers");
+  if(el)el.textContent=formatFollowersDisplay(followersCount);
+}
+function renderCopyrightYear(){
+  var el=document.getElementById("copyYear");
+  if(!el)return;
+  var yr=String(copyrightYear==null?"":copyrightYear).trim()||"2026";
+  if(lang==="bn")yr=toBanglaDigits(yr);
+  el.innerHTML="&copy; "+esc(yr)+" Mymensingh Tour Group - MTG";
+}
 function money(n){return'<span class="bn-num">\u09F3'+num(n)+'</span>'}
 function waLink(t){return"https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
@@ -428,18 +470,44 @@ function dur(t){
   return'<span class="dur-text" lang="'+lang+'">'+nStr+T("n")+dStr+T("d")+'</span>';
 }
 
-/* Ensure hero banner comes strictly from GitHub (relative file in repo or raw GitHub fallback) */
-(function initGitHubHeroBanner(){
+var IMAGE_FALLBACK_MAP={
+  "IMG_b67065ca-1b63-484e-8973-08c22f15fbdb.jpg":"https://raw.githubusercontent.com/JESUN08/MTG/main/IMG_b67065ca-1b63-484e-8973-08c22f15fbdb.jpg",
+  "IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg":"https://raw.githubusercontent.com/JESUN08/MTG/main/IMG_78498e86-0827-4abd-b2ad-44a7ac1a250f.jpg"
+};
+function resolveImageUrl(raw){
+  var s=String(raw==null?"":raw).trim();
+  if(!s)return"";
+  return s;
+}
+function buildImgHtml(rawSrc,altText,extraId){
+  var clean=resolveImageUrl(rawSrc);
+  if(!clean)return"";
+  var fb=/^https?:\/\//i.test(clean)?"":(IMAGE_FALLBACK_MAP[clean]||("https://raw.githubusercontent.com/JESUN08/MTG/main/"+clean.replace(/^\/+/,"")));
+  var idAttr=extraId?' id="'+esc(extraId)+'"':"";
+  var fbAttr=fb?' data-fb="'+esc(fb)+'"':"";
+  return'<img'+idAttr+' src="'+esc(clean)+'"'+fbAttr+' alt="'+esc(altText||"")+'" loading="lazy">';
+}
+function renderHeroBanner(){
   var heroImg=document.getElementById("heroBannerImg");
   if(!heroImg)return;
-  heroImg.addEventListener("error",function(){
-    if(heroImg.dataset.fallbackTried==="1")return;
-    heroImg.dataset.fallbackTried="1";
+  var target=String(heroBannerSrc==null?"":heroBannerSrc).trim()||GITHUB_HERO_FILE;
+  var resolved=resolveImageUrl(target);
+  var fb=/^https?:\/\//i.test(resolved)?"":(IMAGE_FALLBACK_MAP[resolved]||("https://raw.githubusercontent.com/JESUN08/MTG/main/"+resolved.replace(/^\/+/,"")));
+  heroImg.dataset.fb=fb;
+  if(heroImg.getAttribute("src")!==resolved){
+    heroImg.dataset.fallbackTried="";
+    heroImg.dataset.fbTried="";
     var ph=heroImg.closest(".ph");
     if(ph)ph.classList.remove("broken");
     heroImg.style.display="";
-    heroImg.src=GITHUB_HERO_RAW_URL;
-  });
+    heroImg.src=resolved;
+  }
+}
+
+(function initGitHubHeroBanner(){
+  var heroImg=document.getElementById("heroBannerImg");
+  if(!heroImg)return;
+  renderHeroBanner();
 })();
 
 function normCategory(raw){
@@ -501,7 +569,7 @@ function renderTours(){
     var title=(lang==="bn"?(t.bn.t||t.en.t):(t.en.t||t.bn.t))||t.id;
     var desc=(lang==="bn"?(t.bn.x||t.en.x):(t.en.x||t.bn.x))||"";
     var incList=(lang==="bn"?(t.bn.inc.length?t.bn.inc:t.en.inc):(t.en.inc.length?t.en.inc:t.bn.inc))||[];
-    var img=t.img?'<img src="'+esc(t.img)+'" alt="'+esc(title)+'" loading="lazy">':"";
+    var img=buildImgHtml(t.img,title,"");
     var tagText=I18N[lang]["tab_"+t.c]||t.c;
     var activePrice=getActivePrice(t);
     var hasBoth=(t.priceNonAc!=null&&t.priceAc!=null);
@@ -525,19 +593,8 @@ function renderTours(){
 function renderServices(){
   var el=document.getElementById("servicesGrid");
   if(!el)return;
-  if(sheetStatus==="loading"){
-    el.innerHTML='<div class="status-box">'+esc(T("loading_services"))+'</div>';
-    return;
-  }
-  if(sheetStatus==="error"){
-    el.innerHTML='<div class="status-box">'+esc(T("error_services"))+'</div>';
-    return;
-  }
-  if(!services.length){
-    el.innerHTML='<div class="status-box">'+esc(T("empty_services"))+'</div>';
-    return;
-  }
-  el.innerHTML=services.map(function(s){
+  var items=(services&&services.length)?services:FALLBACK_SERVICES;
+  el.innerHTML=items.map(function(s){
     var label=(lang==="bn"?(s.bn||s.en):(s.en||s.bn))||"";
     return'<div>'+esc(label)+'</div>';
   }).join("");
@@ -546,26 +603,18 @@ function renderServices(){
 function renderGallery(){
   var el=document.getElementById("galleryGrid");
   if(!el)return;
-  if(sheetStatus==="loading"){
-    el.innerHTML='<div class="status-box">'+esc(T("loading_gallery"))+'</div>';
-    return;
-  }
-  if(sheetStatus==="error"){
-    el.innerHTML='<div class="status-box">'+esc(T("error_gallery"))+'</div>';
-    return;
-  }
-  if(!gallery.length){
-    el.innerHTML='<div class="status-box">'+esc(T("empty_gallery"))+'</div>';
-    return;
-  }
-  el.innerHTML=gallery.map(function(g){
+  var items=(gallery&&gallery.length)?gallery:FALLBACK_GALLERY;
+  el.innerHTML=items.map(function(g){
     var cap=(lang==="bn"?(g.bn||g.en):(g.en||g.bn))||"";
-    var imgTag=g.img?'<img src="'+esc(g.img)+'" alt="" loading="lazy">':"";
+    var imgTag=buildImgHtml(g.img,cap,"");
     return'<figure><div class="ph'+(g.img?"":" noimg")+'" data-label="MTG">'+imgTag+'</div>'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':'')+'</figure>';
   }).join("");
 }
 
 function renderAll(){
+  renderFollowersStat();
+  renderCopyrightYear();
+  renderHeroBanner();
   renderTours();
   renderServices();
   renderGallery();
@@ -580,7 +629,6 @@ function applyLang(l,save){
   });
   document.querySelectorAll("[data-ph]").forEach(function(el){el.placeholder=T(el.dataset.ph)});
   document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
-  document.getElementById("fFollowing").textContent=num(6);
   document.title=T("title");
   renderAll();
   if(cur){setTrip();updateTotal()}
@@ -593,9 +641,14 @@ document.getElementById("tabs").addEventListener("click",function(e){
   b.setAttribute("aria-pressed","true");filter=b.dataset.f;renderTours();
 });
 
-/* image fallback */
 function broke(im){
-  if(im.id==="heroBannerImg"&&im.dataset.fallbackTried!=="1"){
+  var fb=im.dataset.fb;
+  if(fb&&im.dataset.fbTried!=="1"&&im.src!==fb){
+    im.dataset.fbTried="1";
+    im.src=fb;
+    return;
+  }
+  if(im.id==="heroBannerImg"&&im.dataset.fallbackTried!=="1"&&im.src!==GITHUB_HERO_RAW_URL){
     im.dataset.fallbackTried="1";
     im.src=GITHUB_HERO_RAW_URL;
     return;
@@ -609,8 +662,15 @@ document.querySelectorAll("img").forEach(function(im){if(im.complete&&im.natural
 
 document.querySelectorAll("[data-wa]").forEach(function(a){a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 
-/* booking modal */
-var modal=document.getElementById("modal"),bookName=document.getElementById("bookName"),bookSeats=document.getElementById("bookSeats"),bookTotal=document.getElementById("bookTotal"),cur=null,lastBtn=null;
+var modal=document.getElementById("modal"),
+    bookName=document.getElementById("bookName"),
+    bookPhone=document.getElementById("bookPhone"),
+    bookAddress=document.getElementById("bookAddress"),
+    bookSeats=document.getElementById("bookSeats"),
+    bookNote=document.getElementById("bookNote"),
+    bookTotal=document.getElementById("bookTotal"),
+    cur=null,lastBtn=null;
+
 function seats(){var s=parseInt(bookSeats.value,10);return s>0?s:1}
 function updateTotal(){
   if(!cur)return;
@@ -653,15 +713,28 @@ modal.addEventListener("click",function(e){if(e.target===modal)closeModal()});
 document.getElementById("bookGo").addEventListener("click",function(){
   var n=bookName.value.trim();
   if(!n){bookName.focus();return}
+  var phVal=bookPhone.value.trim();
+  var addrVal=bookAddress.value.trim();
+  var noteVal=bookNote.value.trim();
   if(!cur)return;
   var s=seats();
   var unitPrice=getActivePrice(cur);
   var enTitle=cur.en.t||cur.bn.t||cur.id;
   var cabText=(cur.priceNonAc!=null&&cur.priceAc!=null)?(cur.cab==="ac"?"AC":"Non-AC"):(cur.priceAc!=null&&cur.priceNonAc==null?"AC":"Non-AC");
-  window.open(waLink("Assalamu Alaikum MTG,\nI would like to request seats for this tour.\n\nTour: "+enTitle+" ("+cur.n+" nights / "+cur.d+" days)\nOption: "+cabText+"\nName: "+n+"\nSeats: "+s+"\nFare per person: BDT "+unitPrice.toLocaleString("en-IN")+"\nEstimated total: BDT "+(unitPrice*s).toLocaleString("en-IN")+"\n\nPlease confirm seat availability and send payment/advance instructions. Thank you."),"_blank","noopener");
+  var msg="Assalamu Alaikum MTG,\nI would like to request seats for this tour.\n\n"+
+    "Tour: "+enTitle+" ("+cur.n+" nights / "+cur.d+" days)\n"+
+    "Option: "+cabText+"\n"+
+    "Name: "+n+"\n"+
+    (phVal?"Phone: "+phVal+"\n":"")+
+    (addrVal?"Address: "+addrVal+"\n":"")+
+    "Seats: "+s+"\n"+
+    "Fare per person: BDT "+unitPrice.toLocaleString("en-IN")+"\n"+
+    "Estimated total: BDT "+(unitPrice*s).toLocaleString("en-IN")+"\n"+
+    (noteVal?"Note: "+noteVal+"\n":"")+
+    "\nPlease confirm seat availability and send payment/advance instructions. Thank you.";
+  window.open(waLink(msg),"_blank","noopener");
 });
 
-/* inquiry */
 function val(id){return document.getElementById(id).value.trim()}
 function buildInquiryMessage(){
   var g=document.getElementById("inqGroup"),grp=I18N.en[g.options[g.selectedIndex].dataset.i];
@@ -674,7 +747,6 @@ document.getElementById("mailBtn").addEventListener("click",function(){
   location.href="mailto:"+MAIL+"?subject="+encodeURIComponent("Custom tour inquiry - "+val("inqName"))+"&body="+encodeURIComponent(buildInquiryMessage());
 });
 
-/* mobile nav */
 var nav=document.getElementById("nav"),burger=document.getElementById("burger");
 function setNav(o){nav.classList.toggle("open",o);burger.setAttribute("aria-expanded",o)}
 burger.addEventListener("click",function(e){e.stopPropagation();setNav(!nav.classList.contains("open"))});
@@ -682,15 +754,62 @@ nav.addEventListener("click",function(e){if(e.target.closest("a"))setNav(false)}
 document.addEventListener("click",function(e){if(nav.classList.contains("open")&&!nav.contains(e.target)&&!burger.contains(e.target))setNav(false)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(modal.classList.contains("open"))closeModal();setNav(false)}});
 
-/* Google Visualization / GViz loader for sheet tabs */
-function fetchSheetTab(sheetName){
+function parseCsvRows(csvText){
+  var rows=[];
+  var curRow=[];
+  var curVal="";
+  var inQuotes=false;
+  for(var i=0;i<csvText.length;i++){
+    var ch=csvText[i];
+    if(inQuotes){
+      if(ch==='"'&&csvText[i+1]==='"'){curVal+='"';i++;}
+      else if(ch==='"'){inQuotes=false;}
+      else{curVal+=ch;}
+    }else{
+      if(ch==='"'){inQuotes=true;}
+      else if(ch===','){curRow.push(curVal.trim());curVal="";}
+      else if(ch==='\n'||ch==='\r'){
+        if(ch==='\r'&&csvText[i+1]==='\n')i++;
+        curRow.push(curVal.trim());
+        if(curRow.some(function(cell){return cell!==""}))rows.push(curRow);
+        curRow=[];curVal="";
+      }else{curVal+=ch;}
+    }
+  }
+  if(curVal.length||curRow.length){
+    curRow.push(curVal.trim());
+    if(curRow.some(function(cell){return cell!==""}))rows.push(curRow);
+  }
+  if(!rows.length)return[];
+  var headers=rows[0].map(function(h,idx){
+    return String(h||"").trim().toLowerCase().replace(/\s+/g,"_")||("col_"+idx);
+  });
+  return rows.slice(1).map(function(r){
+    var obj={};
+    headers.forEach(function(h,idx){obj[h]=(r[idx]!=null)?String(r[idx]).trim():"";});
+    return obj;
+  });
+}
+
+function fetchSheetTabCsv(sheetName){
+  var url="https://docs.google.com/spreadsheets/d/"+encodeURIComponent(SHEET_ID)+"/gviz/tq?tqx=out:csv&sheet="+encodeURIComponent(sheetName)+"&_cb="+Date.now();
+  return fetch(url).then(function(res){
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    return res.text();
+  }).then(function(txt){
+    if(!txt||/<!doctype html|<html/i.test(txt))throw new Error("Invalid CSV");
+    return parseCsvRows(txt);
+  });
+}
+
+function fetchSheetTabGviz(sheetName){
   return new Promise(function(resolve,reject){
     var cbName="mtgGvizCb_"+sheetName.replace(/[^a-zA-Z0-9]/g,"_")+"_"+Math.random().toString(36).slice(2,8);
     var script=document.createElement("script");
     var timer=setTimeout(function(){
       cleanup();
       reject(new Error("Timeout loading "+sheetName));
-    },10000);
+    },8000);
 
     function cleanup(){
       clearTimeout(timer);
@@ -723,7 +842,7 @@ function fetchSheetTab(sheetName){
       resolve(rows);
     };
 
-    script.src="https://docs.google.com/spreadsheets/d/"+encodeURIComponent(SHEET_ID)+"/gviz/tq?sheet="+encodeURIComponent(sheetName)+"&tqx=responseHandler:"+cbName;
+    script.src="https://docs.google.com/spreadsheets/d/"+encodeURIComponent(SHEET_ID)+"/gviz/tq?sheet="+encodeURIComponent(sheetName)+"&tqx=responseHandler:"+cbName+"&_cb="+Date.now();
     script.onerror=function(){
       cleanup();
       reject(new Error("Network error loading "+sheetName));
@@ -732,14 +851,67 @@ function fetchSheetTab(sheetName){
   });
 }
 
+function fetchSheetTab(sheetName){
+  return fetchSheetTabGviz(sheetName).catch(function(){
+    return fetchSheetTabCsv(sheetName);
+  });
+}
+
 function fetchTabWithFallback(names){
   var idx=0;
   function next(){
     if(idx>=names.length)return Promise.reject(new Error("All tab candidates failed"));
     var name=names[idx++];
-    return fetchSheetTab(name).catch(function(){return next()});
+    return fetchSheetTab(name).then(function(rows){
+      if(!rows||!rows.length)return next();
+      return rows;
+    }).catch(function(){return next()});
   }
   return next();
+}
+
+function extractFollowersFromRows(rows){
+  if(!Array.isArray(rows)||!rows.length)return null;
+  var followerKeys=["followers","follower","follower_count","followers_count","total_followers"];
+  for(var i=0;i<rows.length;i++){
+    var r=rows[i]||{};
+    for(var k=0;k<followerKeys.length;k++){
+      var key=followerKeys[k];
+      if(r[key]!=null&&String(r[key]).trim()!==""){
+        return String(r[key]).trim();
+      }
+    }
+    var col0=String(r.col_0!=null?r.col_0:"").trim().toLowerCase();
+    var col1=String(r.col_1!=null?r.col_1:"").trim();
+    if((col0==="followers"||col0==="follower"||col0==="ফলোয়ার")&&col1!==""){
+      return col1;
+    }
+  }
+  return null;
+}
+
+function applySettingsRows(rows){
+  if(!Array.isArray(rows)||!rows.length)return;
+  for(var i=0;i<rows.length;i++){
+    var r=rows[i]||{};
+    var k=String(r.key!=null?r.key:(r.col_0!=null?r.col_0:"")).trim().toLowerCase().replace(/\s+/g,"_");
+    var v=String(r.value!=null?r.value:(r.col_1!=null?r.col_1:"")).trim();
+    if(k&&v){
+      if(k==="followers"||k==="follower"||k==="follower_count"||k==="followers_count"||k==="ফলোয়ার"){
+        followersCount=v;
+      }else if(k==="copyright_year"||k==="copyright"||k==="year"||k==="কপিরাইট"){
+        copyrightYear=v;
+      }else if(k==="hero_banner"||k==="hero"||k==="banner"||k==="hero_image"||k==="হিরো_ব্যানার"){
+        heroBannerSrc=v;
+      }
+    }
+    if(r.copyright_year!=null&&String(r.copyright_year).trim()!==""){
+      copyrightYear=String(r.copyright_year).trim();
+    }
+    if(r.hero_banner!=null&&String(r.hero_banner).trim()!==""){
+      heroBannerSrc=String(r.hero_banner).trim();
+    }
+  }
 }
 
 function isSummaryOrInvalidTourRow(r){
@@ -811,17 +983,26 @@ function loadFromGoogleSheet(){
   sheetStatus="loading";
   renderAll();
   Promise.all([
-    fetchTabWithFallback(["Tours","tours"]),
-    fetchTabWithFallback(["Services","Services ","services"]),
-    fetchTabWithFallback(["Gallery","Gallery ","gallery"])
+    fetchTabWithFallback(["Tours","tours"]).catch(function(){return[]}),
+    fetchTabWithFallback(["Services","Services ","services"]).catch(function(){return[]}),
+    fetchTabWithFallback(["Gallery","Gallery ","gallery"]).catch(function(){return[]}),
+    fetchTabWithFallback(["Settings","settings","Config","config"]).catch(function(){return[]})
   ]).then(function(results){
-    tours=mapTours(results[0]);
-    services=mapServices(results[1]);
-    gallery=mapGallery(results[2]);
+    var parsedTours=mapTours(results[0]);
+    var parsedServices=mapServices(results[1]);
+    var parsedGallery=mapGallery(results[2]);
+    if(parsedTours.length)tours=parsedTours;
+    services=parsedServices.length?parsedServices:FALLBACK_SERVICES.slice();
+    gallery=parsedGallery.length?parsedGallery:FALLBACK_GALLERY.slice();
+    var sheetFollowers=extractFollowersFromRows(results[3])||extractFollowersFromRows(results[0])||extractFollowersFromRows(results[1])||extractFollowersFromRows(results[2]);
+    if(sheetFollowers)followersCount=sheetFollowers;
+    applySettingsRows(results[3]);
     sheetStatus="loaded";
     renderAll();
   }).catch(function(){
-    sheetStatus="error";
+    services=FALLBACK_SERVICES.slice();
+    gallery=FALLBACK_GALLERY.slice();
+    sheetStatus="loaded";
     renderAll();
   });
 }
